@@ -1112,11 +1112,14 @@ Provided “as is”, without warranty. To the extent permitted by law, the auth
 id: "tri"
 title: "Tri"
 aliases: ["new-page-6"]
-updated: {"date":"2026-11-06"}
+updated: {"date":"2026-12-01"}
 -->
 # Tri
 
 Il faut replacer les pages de ce groupe sous [Home](#/) après les avoir finalisées.
+
+Captation : https://youtu.be/fLnRP7jZ_mk  
+Voirie v1 : https://youtu.be/Z-TSSy3IkzQ
 <!--pmd
 id: "backup_teams"
 title: "Backup teams"
