@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "index.html",
-      "hash": "955bc4534ac2060de5c3c980d81b9dd6bbc3efa2e858023f214686e528441cee",
-      "git": "66dd91ed87ad5f48feabeb70a3191a56dd560f48"
+      "hash": "b503bbc8f41d3d3b7f6908fe6f0bfb739c90523f20b63f0df9d7ab64b4373023",
+      "git": "58293715dff314b1aa58ce2f927ea95542197e00"
     },
     {
       "path": ".nojekyll",
@@ -28,8 +28,8 @@
     },
     {
       "path": "sitemap.xml",
-      "hash": "4836584a7532456b882ea59240699bb3ef37501c3b3c23b82e97c8ed86901047",
-      "git": "d43532a3643faec46fad6b85f5dc3f2ff8d0f7de"
+      "hash": "ec4ea630d34abc8511f158425d422c6bb78db59b174c012fe6bd8e412b4094c1",
+      "git": "290e19f8bf730e79b965d4ca079e8188f6f2e81f"
     },
     {
       "path": "site.webmanifest",
@@ -48,8 +48,8 @@
     },
     {
       "path": "portable.md",
-      "hash": "f8748a8d1d7e3372b7d08f0201b3c9e0f28fcacf66e9128016e10c5123e461a1",
-      "git": "9f55de95b3502abd79430c8ff4a2eca545a022ac"
+      "hash": "f8aeca221a058669cc0e7e1b4d4d6e5ddb173842319c53be617c2d4851646589",
+      "git": "4e093deaa379c1a024ee760cd1699f9995833c09"
     },
     {
       "path": "assets/emojis/lien_hsf_confiance_faible.webp",
