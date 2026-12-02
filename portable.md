@@ -910,7 +910,7 @@ id: "ph-2026-11-06"
 title: "PH 2026.11.06"
 parent: "points-hebdo"
 aliases: ["new-page-4","ph-20261106"]
-updated: {"date":"2026-11-20"}
+updated: {"date":"2026-12-02"}
 -->
 # Point Hebdo 2026.11.06
 
@@ -965,7 +965,7 @@ Divers
 * [?] cf  Ing70 ==contact/RDV== 
 * [?]  :warning: :warning: Enjeu vis à vis de la signature de la CAV :warning: :warning: Besoin d'avoir une date pour savoir quand la passerelle serait fonctionnelle pour l'ADS 
 * [?] Confirmer les évolutions futures :  légende dans le module collections, création de favoris/thèmes pour les couches etc. 
-* [?] Intégrer Anthony dans Ma commutauté MT
+* [?] Intégrer Anthony et Delphine dans Ma commutauté MT
  
 :::
 
