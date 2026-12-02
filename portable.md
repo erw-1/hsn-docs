@@ -980,7 +980,7 @@ Divers
 - [?] Mise en place des PV pour SIPR 
 - [?] Mise en place des PV pour applcatif réseaux humides
 - [?] Reproposer des créneaux pour formation GEOTER DSSP 
-- [?] Organiser créneau formation du 20 décembre avec Julie
+- [?] Organiser créneau formation du 20 novembre avec Julie
 :::
 
 
