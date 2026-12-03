@@ -24,14 +24,6 @@ updated: {"date":"2026-12-03"}
 
 Start writing here.
 
-::::columns 2
-### Column 1
-
-::::column
-### Column 2
-
-Column 2 content.
-::::
 <!--pmd
 id: "couche-de-suivi-services"
 title: "Couche de suivi services"
