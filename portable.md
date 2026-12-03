@@ -1366,12 +1366,12 @@ Ici pour supprimer le champ personnalisé, il faut restaurer le nom "Statut 1" q
 id: "retours"
 title: "retours"
 parent: "feedback_appli"
-updated: {"date":"2026-10-28"}
+updated: {"date":"2026-12-03"}
 headingNumbers: "1.1.1.1.1.1.1."
 -->
 # retours
 
-
+investigate pasting multiple images like you would do with microsoft word / mixed content like tables etc
 <!--pmd
 id: "bugs"
 title: "bugs"
