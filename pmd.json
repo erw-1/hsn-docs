@@ -101,7 +101,10 @@
   "reader": {
     "tocTitle": "on-this-page",
     "print": true,
-    "readingWidth": "full"
+    "readingWidth": "full",
+    "phone": {
+      "headerCollapse": true
+    }
   },
   "site": {
     "url": "https://erw-1.github.io/hsn-docs/",
