@@ -910,7 +910,7 @@ id: "ph-2026-11-06"
 title: "PH 2026.11.06"
 parent: "points-hebdo"
 aliases: ["new-page-4","ph-20261106"]
-updated: {"date":"2026-12-02"}
+updated: {"date":"2026-12-03"}
 -->
 # Point Hebdo 2026.11.06
 
