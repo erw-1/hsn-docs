@@ -1174,8 +1174,9 @@ Erwan
 - Projet cimetière 
 
 
-> [!TIP] lolezeaeae
-> Helpful note.
+:::success lolezeaeae
+Helpful note.
+:::
 <!--pmd
 id: "feedback_appli"
 title: "Feedback appli"
