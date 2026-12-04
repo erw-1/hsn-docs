@@ -1279,7 +1279,23 @@ Article,Journey,25
 
 
 Bottom bar icon intuitiveness pass.  
-Explorer make similar to the tree svg
+Explorer make similar to the tree toggle svg
+
+
+
+
+
+Brainstorm ideas to make Mobile top bar look more polished 
+
+![screenshot_20261204_164427_samsung_browser](assets/screenshot_20261204_164427_samsung_browser.jpg)
+
+![screenshot_20261204_164401_samsung_browser](assets/screenshot_20261204_164401_samsung_browser.jpg)
+
+
+The raw md block line collapsed arrow is impossible to tap on mobile 
+
+<center><video class="pmd-media pmd-video" src="assets/screen_recording_20261204_164614_samsung_browser.mp4" autoplay loop muted playsinline width="7" title="screen_recording_20261204_164614_samsung_browser">screen_recording_20261204_164614_samsung_browser</video></center>
+
 
 <!--pmd
 id: "tri"
