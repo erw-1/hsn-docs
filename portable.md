@@ -1060,11 +1060,11 @@ zzzz
 
 ### Erwan 
 
-Tri + réorganisation de l'arbre des couches pour Cyril
+- Tri + réorganisation de l'arbre des couches pour Cyril
 
-![image](assets/image.png)
+    ![image](assets/image.png)
 
-
+- finaliser dernières demandes API (j'ai donné 1-2 semaines de délais vu les sujets en cours)
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
