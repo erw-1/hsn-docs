@@ -1054,15 +1054,14 @@ zzzz
 
 ### France 
 
-==RDV SIPR== 
+* ==RDV SIPR== 
 cf. [Tableau de suivi](#/suivi_mt_voirie)
+* ==RDV ERIDANIS== points liés au SPANC 
 
 
 
 
-rdv eridanis pour rapprocher le rdv pour le spanc car je dois partir pour couthenans 
-
-> voir l'actualité à quel point c'est possible de caler une variable dans le message pour ex fêtes de fin d'année 
+voir l'actualité à quel point c'est possible de caler une variable dans le message pour ex fêtes de fin d'année 
 
 voir pour les ocmptes geoter TERRES DE SAONE SI ILS ONT LEURS COMPTES SI ILS SE SONT DEJA CONNECT2S OU QUO :joy:
 
@@ -1082,6 +1081,8 @@ reprogrammer les différentes thématiques
     ![image](assets/image.png)
 
 - finaliser dernières demandes API (j'ai donné 1-2 semaines de délais vu les sujets en cours)
+
+
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
