@@ -1228,6 +1228,12 @@ Issues indicator sometimes being shown when it's an ongoing check, it's not guar
 
 ![screenshot_20261204_161857_samsung_browser](assets/screenshot_20261204_161857_samsung_browser.jpg)
 
+On mobile, tapping a custom emoji from the menu doesnt close it. However tapping closes the menu as expected.
+
+:japanese_ogre::lien_hsf_confiance_faible::lien_hsf_confiance_moyenne::imp:
+:pto_aucun::pto_aucun::pto_aucun::pto_aucun::pto_aucun::pto_aucun::pto_aucun:
+
+/
 
 
 
