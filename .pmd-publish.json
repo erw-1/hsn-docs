@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "index.html",
-      "hash": "bb37e8f1ee1c12c2abd1ec76b5395e75a64db6adcb24d0b9232ddd09a5b20346",
-      "git": "e5312185b6b882ffcec5d92aca55544cfd3a91c6"
+      "hash": "0ae46af17045b20890e8704fa4387b9a4e74c806898962f938a323327250cb35",
+      "git": "1197d8f39d93051fd945d850a254bec3e5a14aa7"
     },
     {
       "path": ".nojekyll",
@@ -48,8 +48,8 @@
     },
     {
       "path": "portable.md",
-      "hash": "e42b29a1940fb425d13b128aa8a1b14b0c495df714f066cb2a6252275a9182ad",
-      "git": "4c3b06e284204ef2cdc86e5b54950a0985ab5b4b"
+      "hash": "8b5f94f9dcc30a06804126880a54cc87f07609f1f457eeb283cf5a2b6a42e875",
+      "git": "952cfc6a6f81454abd3c064a1f6f8673c80c7c50"
     },
     {
       "path": "assets/emojis/lien_hsf_confiance_faible.webp",
@@ -285,6 +285,11 @@
       "path": "assets/screenshot_20261204_162649_samsung_browser.jpg",
       "hash": "3245822fff93586aadb5b96843c1cffbb02e89fd7d892dbcd20cf49453005a08",
       "git": "d5ed9940925b43ce1337434c0db009d73ddc9b2e"
+    },
+    {
+      "path": "assets/screenshot_20261204_163009_samsung_browser.jpg",
+      "hash": "cdc7db755b69ebb6d12306e139132b127f29157ae24037eecfae2575d1e337cf",
+      "git": "fb499e7b857ea976a5956425727fe931eadd1db5"
     }
   ]
 }
