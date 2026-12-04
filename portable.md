@@ -68,26 +68,6 @@ updated: {"date":"2026-12-04"}
 2. Laire (INSEE : 25322)
 3. Le Vernoy (INSEE : 25608)
 <!--pmd
-id: "lol"
-title: "lol"
-parent: "communes-hsn"
-aliases: ["new-page-15"]
-updated: {"date":"2026-12-04"}
--->
-# lol
-
-Start writing here.
-<!--pmd
-id: "this-is-an-epic-page"
-title: "this is an epic page"
-parent: "lol"
-aliases: ["new-page-16"]
-updated: {"date":"2026-12-04"}
--->
-# this is an epic page
-
-Start writing here.
-<!--pmd
 id: "couche-de-suivi-services"
 title: "Couche de suivi services"
 parent: "home"
