@@ -1249,7 +1249,14 @@ Power api display has overlapping text.
 ![screenshot_20261204_163009_samsung_browser](assets/screenshot_20261204_163009_samsung_browser.jpg)
 
 
-Swipping from the preview pane makes the animation flicker a bit
+Swipping from the preview pane to the raw md pane makes the animation flicker a bit
+
+![screen_recording_20261204_163228_samsung_browser](assets/screen_recording_20261204_163228_samsung_browser.mp4 "GIF mode")
+
+Maybe make phone browsers / return shortcuts make them return from pane to pane, not necessarily page to page
+
+Inputing a space after a slash should close the slash suggestion UI
+
 
 <!--pmd
 id: "tri"
