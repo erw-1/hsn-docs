@@ -1041,7 +1041,7 @@ Merci d'avoir utilisé la doc :fire:
 
 <!--pmd
 id: "new-page-7_copy"
-title: "PH 2026.11."
+title: "PH 2026.12.04"
 parent: "points-hebdo"
 updated: {"date":"2026-12-04"}
 -->
