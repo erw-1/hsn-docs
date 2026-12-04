@@ -1249,6 +1249,8 @@ Power api display has overlapping text.
 ![screenshot_20261204_163009_samsung_browser](assets/screenshot_20261204_163009_samsung_browser.jpg)
 
 
+Swipping from the preview pane makes the animation flicker a bit
+
 <!--pmd
 id: "tri"
 title: "Tri"
