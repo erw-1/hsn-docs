@@ -1076,8 +1076,6 @@ reprogrammer les différentes thématiques
 
 ### Erwan 
 
-- Test 
-
 - Tri + réorganisation de l'arbre des couches pour Cyril
 
     ![image](assets/image.png)
