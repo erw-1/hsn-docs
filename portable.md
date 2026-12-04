@@ -1065,7 +1065,10 @@ cf. [Tableau de suivi](#/suivi_mt_voirie)
      * Vu avec Jordy, comme ce n'est pas prévu dans la commande initiale, cela mérité un dvp supplémentaire (FB : je ne suis pas interessée par cette implementation) 
 
 * ==Formation GEOTER CCTDS== 
-    [?] Vérifier comptes GEOTER
+    * 1. Vérifier les comptes GEOTER (est-ce qu'ils les ont déjà reçus?)
+    * Voir pour signature du bon de commande pour la convention centrale d'achats (cf. Julie)
+        * Voir pour caler un point pour l'accompagnement lié à la route (cf. Erwan)
+        * Convenir avec Monsieur MAGNIN Antoni si la seule formation de la CCTDS convient également pour la formation Chargey-les-ports
 
 
 voir pour le 17/12 des questions sur la domanialité des données pour aramis v3 notamment pour reseaux humidezs
