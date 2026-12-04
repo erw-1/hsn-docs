@@ -1258,7 +1258,8 @@ Maybe make phone browsers / return shortcuts make them return from pane to pane,
 Inputing a space after a slash should close the slash suggestion UI
 
 
-
+Mobile editor settings pass : hide every setting that has no effect on mobile. 
+Ideas for new settings : auto hide top bar (can be , auto hide bottom bar (mobile only)
 
 <!--pmd
 id: "tri"
