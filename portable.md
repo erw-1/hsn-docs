@@ -1237,6 +1237,14 @@ On mobile, tapping a custom emoji from the menu doesnt close it. However tapping
 
 
 
+Tool slash suggestions take a huge width, also another idea if it's not already the case, reuse the emoji suggestion tech
+
+![screenshot_20261204_162649_samsung_browser](assets/screenshot_20261204_162649_samsung_browser.jpg)
+
+
+:fi
+
+
 <!--pmd
 id: "tri"
 title: "Tri"
