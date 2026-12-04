@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "index.html",
-      "hash": "e8c05e4ea05732e2dd608ff38f641605d4fc4e2d5caa118136c1affebea15924",
-      "git": "a80e6e14b7b36167753c1acb7a0e1ed5b3a25ed2"
+      "hash": "a10ef638e948e56da96ff6b64219e41ae71d51127bc9dfcfd1e8313c93216981",
+      "git": "4211162df9b5345e9ed01d21842ee1bb0613c201"
     },
     {
       "path": ".nojekyll",
@@ -48,8 +48,8 @@
     },
     {
       "path": "portable.md",
-      "hash": "9a50eb4a60cb3f507663fda7a76b828d2f7407b86fece8be00f983b8ff696c22",
-      "git": "828365b7158fcc144cd85642efa8968d114fa19d"
+      "hash": "8cfa38a6b6d9ff26f43342eaf63e87b34a16d99784262ad9a08c98a4c87fd2b2",
+      "git": "b49526e99e1391f05020af3e5f2a7d0d31d5d2a5"
     },
     {
       "path": "assets/emojis/lien_hsf_confiance_faible.webp",
@@ -237,6 +237,11 @@
       "git": "609ba5492c5eca0adc78d38b976cb05c9fc574d0"
     },
     {
+      "path": "assets/image.png",
+      "hash": "2e0acdc5f8300ee67bb56e75ac4076011f71a838adf0f5f98686a7f8e1624855",
+      "git": "c2673b92e068c66e2db05da9ce8eb97406f20583"
+    },
+    {
       "path": "assets/legende-fibre-hsf.svg",
       "hash": "795e88edfe879ca85229e815307973d1eaccdd7af5fd72479b10a80f93b68537",
       "git": "1dec5090b075e2ebe42a8b4df29fa4bc600fb00b"
@@ -265,11 +270,6 @@
       "path": "assets/screenshot_20261104_113633_samsung_browser.jpg",
       "hash": "4ebaeb8f218425542f2fb31d39e6dfe515e828598adfc463039aae510934a637",
       "git": "b9f0323c966454956b071b63cf8cb59158bb78bd"
-    },
-    {
-      "path": "assets/image.png",
-      "hash": "2e0acdc5f8300ee67bb56e75ac4076011f71a838adf0f5f98686a7f8e1624855",
-      "git": "c2673b92e068c66e2db05da9ce8eb97406f20583"
     }
   ]
 }

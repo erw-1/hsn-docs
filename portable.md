@@ -1214,6 +1214,16 @@ You must credit the original creator(s) and preserve all copyright notices and t
 Provided “as is”, without warranty. To the extent permitted by law, the authors accept no liability.
 ```
 <!--pmd
+id: "new-page-15"
+title: "feedback 20261204 mobile"
+parent: "feedback_appli"
+updated: {"date":"2026-12-04"}
+-->
+# feedback 20261204 mobile
+
+
+/
+<!--pmd
 id: "tri"
 title: "Tri"
 aliases: ["new-page-6"]
