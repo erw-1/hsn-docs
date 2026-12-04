@@ -62,15 +62,19 @@ updated: {"date":"2026-12-04"}
 20. Sauvagney (INSEE : 25536)
 21. Villers-Buzon (INSEE : 25622)
 
-```txt
-25072,25570,25055
-```
- 
 ## ==Communauté de communes du Pays d’Héricourt (SIREN : 247000722)==
 
 1. Aibre (INSEE : 25008)
 2. Laire (INSEE : 25322)
 3. Le Vernoy (INSEE : 25608)
+
+---
+
+> [!note] Codes insee
+> 
+> ```text
+> 25072,25570,25055,25101,25150,25162,25164,25172,25217,25225,25235,25257,25317,25326,25332,25374,25383,25414,25455,25482,25510,25536,25622,25008,25322,25608
+> ```
 <!--pmd
 id: "couche-de-suivi-services"
 title: "Couche de suivi services"
