@@ -78,6 +78,16 @@ updated: {"date":"2026-12-04"}
 
 Start writing here.
 <!--pmd
+id: "this-is-an-epic-page"
+title: "this is an epic page"
+parent: "lol"
+aliases: ["new-page-16"]
+updated: {"date":"2026-12-04"}
+-->
+# this is an epic page
+
+Start writing here.
+<!--pmd
 id: "couche-de-suivi-services"
 title: "Couche de suivi services"
 parent: "home"
