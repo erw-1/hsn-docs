@@ -1241,10 +1241,12 @@ Tool slash suggestions take a huge width, also another idea if it's not already 
 
 ![screenshot_20261204_162649_samsung_browser](assets/screenshot_20261204_162649_samsung_browser.jpg)
 
-:::warning
-Helpful note.
-:::
+---
 
+
+Power api display has overlapping text. 
+
+![screenshot_20261204_163009_samsung_browser](assets/screenshot_20261204_163009_samsung_browser.jpg)
 
 
 <!--pmd
