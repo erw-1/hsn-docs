@@ -1064,7 +1064,8 @@ cf. [Tableau de suivi](#/suivi_mt_voirie)
  * ==ERIDANIS== voir l'actualité à quel point c'est possible de caler une variable dans le message pour ex fêtes de fin d'année 
      * Vu avec Jordy, comme ce n'est pas prévu dans la commande initiale, cela mérité un dvp supplémentaire (FB : je ne suis pas interessée par cette implementation) 
 
-voir pour les ocmptes geoter TERRES DE SAONE SI ILS ONT LEURS COMPTES SI ILS SE SONT DEJA CONNECT2S OU QUO :joy:
+* ==Formation GEOTER CCTDS== 
+    [?] Vérifier comptes GEOTER
 
 
 voir pour le 17/12 des questions sur la domanialité des données pour aramis v3 notamment pour reseaux humidezs
