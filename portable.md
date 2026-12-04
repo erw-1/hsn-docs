@@ -25,6 +25,16 @@ updated: {"date":"2026-12-03"}
 Start writing here.
 
 <!--pmd
+id: "communes-hsn"
+title: "Communes HSN"
+parent: "home"
+aliases: ["new-page-14"]
+updated: {"date":"2026-12-04"}
+-->
+# Communes HSN
+
+Start writing here.
+<!--pmd
 id: "couche-de-suivi-services"
 title: "Couche de suivi services"
 parent: "home"
@@ -1001,9 +1011,10 @@ Divers
 
 
 <!--pmd
-id: "new-page-7"
+id: "ph-2026-11-20"
 title: "PH 2026.11.20"
 parent: "points-hebdo"
+aliases: ["new-page-7"]
 updated: {"date":"2026-11-20"}
 -->
 # PH 2026.11.20
@@ -1088,49 +1099,6 @@ reprogrammer les différentes thématiques
 - finaliser dernières demandes API (j'ai donné 1-2 semaines de délais vu les sujets en cours)
 
 
-<!--pmd
-id: "ph-2026-12-04"
-title: "PH 2026.12.04"
-parent: "points-hebdo"
-aliases: ["new-page-7_copy"]
-updated: {"date":"2026-12-04"}
--->
-# PH 2026.12.04
-
-:::info
-zzzz
-:::
-
-
-### France 
-
-* ==RDV SIPR== 
-cf. [Tableau de suivi](#/suivi_mt_voirie)
-* ==RDV ERIDANIS== points liés au SPANC 
-
-
-
-
-voir l'actualité à quel point c'est possible de caler une variable dans le message pour ex fêtes de fin d'année 
-
-voir pour les ocmptes geoter TERRES DE SAONE SI ILS ONT LEURS COMPTES SI ILS SE SONT DEJA CONNECT2S OU QUO :joy:
-
-
-voir pour le 17/12 des questions sur la domanialité des données pour aramis v3 notamment pour reseaux humidezs
-pcrs : faire une carte des hameux et des noms de communes pour enedis 
-toillettage pour geoter 
-
-reprogrammer les différentes thématiques 
-
-
-
-### Erwan 
-
-- Tri + réorganisation de l'arbre des couches pour Cyril
-
-    ![image](assets/image.png)
-
-- finaliser dernières demandes API (j'ai donné 1-2 semaines de délais vu les sujets en cours)
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
