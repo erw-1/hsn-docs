@@ -1278,6 +1278,9 @@ Article,Journey,25
 ```
 
 
+Bottom bar icon intuitiveness pass.  
+Explorer make similar to the tree svg
+
 <!--pmd
 id: "tri"
 title: "Tri"
