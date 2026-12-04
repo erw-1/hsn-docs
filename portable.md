@@ -1054,7 +1054,24 @@ zzzz
 
 ### France 
 
-==Divers==
+==RDV SIPR== 
+cf. [Link text](#/)
+
+
+
+
+rdv eridanis pour rapprocher le rdv pour le spanc car je dois partir pour couthenans 
+
+> voir l'actualité à quel point c'est possible de caler une variable dans le message pour ex fêtes de fin d'année 
+
+voir pour les ocmptes geoter TERRES DE SAONE SI ILS ONT LEURS COMPTES SI ILS SE SONT DEJA CONNECT2S OU QUO 
+
+
+voir pour le 17/12 des questions sur la domanialité des données pour aramis v3 notamment pour reseaux humidezs
+pcrs : faire une carte des hameux et des noms de communes pour enedis 
+toillettage pour geoter 
+
+reprogrammer les différentes thématiques 
 
 
 
@@ -1065,6 +1082,8 @@ zzzz
     ![image](assets/image.png)
 
 - finaliser dernières demandes API (j'ai donné 1-2 semaines de délais vu les sujets en cours)
+
+
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
