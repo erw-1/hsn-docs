@@ -966,7 +966,7 @@ Divers
 * [?] cf  Ing70 ==contact/RDV== 
 * [?]  :warning: :warning: Enjeu vis à vis de la signature de la CAV :warning: :warning: Besoin d'avoir une date pour savoir quand la passerelle serait fonctionnelle pour l'ADS 
 * [?] Confirmer les évolutions futures :  légende dans le module collections, création de favoris/thèmes pour les couches etc. 
-* [?] Intégrer Anthony et Delphine dans Ma commutauté MT
+* [x] Intégrer Anthony et Delphine dans Ma commutauté MT
  
 :::
 
