@@ -33,12 +33,12 @@ updated: {"date":"2026-12-04"}
 -->
 # Communes HSN
 
-==Communauté de communes du Pays de Villersexel (SIREN : 247000714)==
+## ==Communauté de communes du Pays de Villersexel (SIREN : 247000714)==
 
 1. Bonnal (INSEE : 25072)
 2. Tressandans (INSEE : 25570)
 
-==Communauté de communes du Val Marnaysien (SIREN: 200041887)==
+## ==Communauté de communes du Val Marnaysien (SIREN: 200041887)==
 
 1. Berthelange (INSEE : 25055)
 2. Burgille (INSEE : 25101)
@@ -62,7 +62,7 @@ updated: {"date":"2026-12-04"}
 20. Sauvagney (INSEE : 25536)
 21. Villers-Buzon (INSEE : 25622)
  
-==Communauté de communes du Pays d’Héricourt (SIREN : 247000722)==
+## ==Communauté de communes du Pays d’Héricourt (SIREN : 247000722)==
 
 1. Aibre (INSEE : 25008)
 2. Laire (INSEE : 25322)
