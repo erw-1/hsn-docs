@@ -1041,7 +1041,7 @@ Merci d'avoir utilisé la doc :fire:
 
 <!--pmd
 id: "new-page-7_copy"
-title: "PH 2026.11.20 copy"
+title: "PH 2026.11."
 parent: "points-hebdo"
 updated: {"date":"2026-12-04"}
 -->
@@ -1065,8 +1065,6 @@ zzzz
     ![image](assets/image.png)
 
 - finaliser dernières demandes API (j'ai donné 1-2 semaines de délais vu les sujets en cours)
-
-
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
