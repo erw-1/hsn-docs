@@ -1259,7 +1259,20 @@ Inputing a space after a slash should close the slash suggestion UI
 
 
 Mobile editor settings pass : hide every setting that has no effect on mobile. 
-Ideas for new settings : auto hide top bar (can be , auto hide bottom bar (mobile only)
+Ideas for new settings : auto hide top bar (can be universal), auto hide bottom bar (mobile only)
+
+
+
+Mermaid diagram error
+
+```mermaid
+sankey-beta
+
+Search,Article,40
+Search,Glossary,10
+Article,Journey,25
+```
+
 
 <!--pmd
 id: "tri"
