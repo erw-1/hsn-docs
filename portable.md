@@ -1221,8 +1221,10 @@ updated: {"date":"2026-12-04"}
 -->
 # feedback 20261204 mobile
 
+Uploading a file on slow networks has no visual feedback, it looks like nothing is happening 
 
-/
+![screenshot_20261204_161857_samsung_browser](assets/screenshot_20261204_161857_samsung_browser.jpg)
+
 <!--pmd
 id: "tri"
 title: "Tri"
