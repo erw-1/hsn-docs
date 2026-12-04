@@ -61,6 +61,10 @@ updated: {"date":"2026-12-04"}
 19. Ruffey-le-Château (INSEE : 25510)
 20. Sauvagney (INSEE : 25536)
 21. Villers-Buzon (INSEE : 25622)
+
+```txt
+25072,25570,25055
+```
  
 ## ==Communauté de communes du Pays d’Héricourt (SIREN : 247000722)==
 
