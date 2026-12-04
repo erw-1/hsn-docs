@@ -1263,7 +1263,11 @@ Ideas for new settings : auto hide top bar (can be universal), auto hide bottom 
 
 
 
-Mermaid diagram error
+Mermaid diagram looking off in the tool UI preview 
+
+![screenshot_20261204_163916_samsung_browser](assets/screenshot_20261204_163916_samsung_browser.jpg)
+
+![screenshot_20261204_163909_samsung_browser](assets/screenshot_20261204_163909_samsung_browser.jpg)
 
 ```mermaid
 sankey-beta
