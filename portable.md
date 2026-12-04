@@ -1221,9 +1221,15 @@ updated: {"date":"2026-12-04"}
 -->
 # feedback 20261204 mobile
 
-Uploading a file on slow networks has no visual feedback, it looks like nothing is happening 
+Uploading a file on slow networks has no visual feedback, it looks like nothing is happening until the file is appended (tested on mobile but might also be the case on desktop)
+
+
+Issues indicator sometimes being shown when it's an ongoing check, it's not guaranteed that is will end up being an actual issue, maybe we could avoid baiting the user by indicating unguaranteed issues
 
 ![screenshot_20261204_161857_samsung_browser](assets/screenshot_20261204_161857_samsung_browser.jpg)
+
+
+
 
 <!--pmd
 id: "tri"
