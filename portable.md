@@ -911,7 +911,7 @@ id: "ph-2026-11-06"
 title: "PH 2026.11.06"
 parent: "points-hebdo"
 aliases: ["new-page-4","ph-20261106"]
-updated: {"date":"2026-12-03"}
+updated: {"date":"2026-12-04"}
 -->
 # Point Hebdo 2026.11.06
 
@@ -962,7 +962,7 @@ Rush MT voirie, Rush préparation du Smart Cities Tour 20261201
 :::info
 Divers
 
-* [?] Confirmer la tenue du Webinaire sur ARAMIS V3? 
+* [x] Confirmer la tenue du Webinaire sur ARAMIS V3? 
 * [?] cf  Ing70 ==contact/RDV== 
 * [?]  :warning: :warning: Enjeu vis à vis de la signature de la CAV :warning: :warning: Besoin d'avoir une date pour savoir quand la passerelle serait fonctionnelle pour l'ADS 
 * [?] Confirmer les évolutions futures :  légende dans le module collections, création de favoris/thèmes pour les couches etc. 
