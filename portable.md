@@ -1137,7 +1137,7 @@ id: "notes-conflans"
 title: "Notes Conflans"
 parent: "déplacements"
 aliases: ["new-page-2"]
-updated: {"date":"2026-11-05"}
+updated: {"date":"2026-12-04"}
 -->
 # Conflans sur Lanterne - Présentation Géoter + Sous-brique réseaux humides
 
@@ -1154,7 +1154,6 @@ Erwan
 - sous brique réseaux humides
 - Supervision IOT
 <br>
-<br>
 
 - Public intéressé par la technique
 - Schéma directeur assainissement
@@ -1163,7 +1162,6 @@ Erwan
 - Cadastre utilisé via des outils pas à jour (cartes.gouv + baltic)
 - frileux monétairement
 - besoin d'intégrer des points avec des liens (type liens CCTV)
-<br>
 <br>
 
 - Besoin d'anticiper les fuites d'eau
@@ -1176,6 +1174,8 @@ Erwan
 - Projet cimetière 
 
 
+> [!TIP]
+> Helpful note.
 <!--pmd
 id: "feedback_appli"
 title: "Feedback appli"
