@@ -1283,8 +1283,6 @@ Explorer make similar to the tree toggle svg
 
 
 
-
-
 Brainstorm ideas to make Mobile top bar look more polished 
 
 ![screenshot_20261204_164427_samsung_browser](assets/screenshot_20261204_164427_samsung_browser.jpg)
