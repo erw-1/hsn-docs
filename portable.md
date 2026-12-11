@@ -1156,7 +1156,8 @@ Point hebdo
 [?] Voir d'après le tableau à cb monte le montant prévisionnel pour GEOTER (pro rata à l'année) (estimation si tout le monde démarre depuis janvier 14 398 euros)  
 [?] Clarifier l'histoire des PV de recette avant le point du 17/12 (voir pour envoyer le 15 si possible)   
 [?] Gateway confirmer si tout est à jour ou pas et voir si on peut afficher le chiffre dans la légende de ce qui reste ou pas  
-[?] données fibre grace THD (le plus tôt c'est le mieux) ( à terme RODP) (statut du cable (aerien/sous terrain) et le propriétaire de l'infrastructure 
+[?] données fibre grace THD (le plus tôt c'est le mieux) ( à terme RODP) (statut du cable (aerien/sous terrain) et le propriétaire de l'infrastructure  
+[?] s'intéresser au standard national sur la voirie mis en place par l'ANCT (VEILLE)
 
 <!--pmd
 id: "notes-conflans"
