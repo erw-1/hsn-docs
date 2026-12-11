@@ -1192,7 +1192,6 @@ Point hebdo
 
 Créer un espace ressource de tutos spécifiques sur des features des applicatifs<br>
 Suite territoriale. Base adresse, SIPR, Geoter, idéalement pour éviter le SAV, il faudrait ship des choses avec quelques tutos sur les fonctions de base.  
-
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
