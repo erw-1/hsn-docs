@@ -1165,17 +1165,20 @@ Point hebdo
 ==Gateway==  
 [?] Confirmer si toutes les données sont à jour.  
 [?] Vérifier s’il est possible d’afficher le chiffre correspondant à ce qui reste dans la légende.  
-==Données fibre / Grace THD==  
-[?] Obtenir les données fibre au plus tôt, notamment en vue de la future RODP.[?] Préciser, pour chaque câble, s’il est aérien ou souterrain, ainsi que le propriétaire de l’infrastructure.  
-==Veille / standard national voirie==
+==Données fibre / Grace THD==    
+[?] Obtenir les données fibre au plus tôt, notamment en vue de la future RODP. 
+[?] Préciser, pour chaque câble, s’il est aérien ou souterrain, ainsi que le propriétaire de l’infrastructure.  
+==Veille / standard national voirie==  
 [?] Suivre le standard national sur la voirie mis en place par l’ANCT.  
-==Standard STAR’Eaux / Sogefi==
-[?] Vérifier l’origine de l’information selon laquelle Sogefi ne serait pas opérateur du standard STAR’Eaux.[?] Faire le point avec Erwan.  
-==Passerelle ADS / ING70==
-[?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.  
-==Cart’ADS==
-[?] Faire le point sur Cart’ADS avec Olivier.  
-==CS SPANC / SOS==  
+==Standard STAR’Eaux / Sogefi==  
+[?] Vérifier l’origine de l’information selon laquelle Sogefi ne serait pas opérateur du standard STAR’Eaux.  
+[?] Faire le point avec Erwan.  
+==Passerelle ADS / ING70==  
+[?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
+==Cart’ADS==  
+[?] Faire le point sur Cart’ADS avec Olivier. 
+ 
+==SPANC (angoisse)==  
 [?] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.  
 [?] Les accès restent coupés tant que le PV n’est pas signé.  
 [?] Bien expliquer que l’outil évolue.  
