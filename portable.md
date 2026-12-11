@@ -1158,7 +1158,8 @@ Point hebdo
 [?] Gateway confirmer si tout est à jour ou pas et voir si on peut afficher le chiffre dans la légende de ce qui reste ou pas  
 [?] données fibre grace THD (le plus tôt c'est le mieux) ( à terme RODP) (statut du cable (aerien/sous terrain) et le propriétaire de l'infrastructure  
 [?] s'intéresser au standard national sur la voirie mis en place par l'ANCT (VEILLE)
-??? d'où sort l'information que sogefi n'est pas op pour le standard star'eaux ???? @erwan
+??? d'où sort l'information que sogefi n'est pas op pour le standard star'eaux ???? @erwan  
+[ ]
 
 
 <!--pmd
