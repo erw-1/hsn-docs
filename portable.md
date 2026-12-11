@@ -1141,12 +1141,13 @@ reprogrammer les différentes thématiques
 
 
 <!--pmd
-id: "new-page-16"
-title: "New page"
+id: "ph-2026-12-11"
+title: "PH 2026.12.11"
 parent: "points-hebdo"
+aliases: ["new-page-16"]
 updated: {"date":"2026-12-11"}
 -->
-# New page
+# PH 2026.12.11
 
 Start writing here.
 <!--pmd
