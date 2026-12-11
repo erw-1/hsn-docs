@@ -1190,7 +1190,7 @@ Point hebdo
 ==SIPR / accompagnement==  
 [?] Préparer le dossier d’accompagnement pour le SIPR.
 
-Créer un espace ressource 
+Créer un espace ressource de tutos spécifiques sur des features des applicatifs 
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
