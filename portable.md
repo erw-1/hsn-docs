@@ -1173,8 +1173,7 @@ Point hebdo
 [?] Suivre le standard national sur la voirie mis en place par l’ANCT.  
 
 ==Standard STAR’Eaux / Sogefi==  
-[?] Vérifier l’origine de l’information selon laquelle Sogefi ne serait pas opérateur du standard STAR’Eaux.  
-[?] Faire le point avec Erwan.  
+[?] d'où vient l'information comme quoi SOGEFI ne veut pas partir sur le sujet star'eaux?? 
 
 ==Passerelle ADS / ING70==  
 [?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
