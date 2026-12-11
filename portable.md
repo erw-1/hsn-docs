@@ -1180,9 +1180,8 @@ Point hebdo
 [x] Faire le point sur Cart’ADS avec Olivier (où est-ce qu'on en est?). 
  
 ==SPANC (angoisse)==  
-[?] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.  
-[?] Les accès restent coupés tant que le PV n’est pas signé.  
-[?] Bien expliquer que l’outil évolue.  
+[x] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.  
+[?] Les accès restent coupés tant que l 
 
 ==Saint-Rémy / contrats et données==  
 [?] Clarifier la question concernant Saint-Rémy, les contrats et les données.  
