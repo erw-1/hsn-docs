@@ -1175,7 +1175,7 @@ Point hebdo
 ==Standard STAR’Eaux / Sogefi==  
 [?] d'où vient l'information comme quoi SOGEFI ne veut pas partir sur le sujet star'eaux?? 
 
-==Passerelle ADS / ING70==  
+==Passerelle ADS / ING70 // SOGEFI==  
 [?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
 
 ==Cart’ADS==  
