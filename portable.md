@@ -1151,7 +1151,7 @@ updated: {"date":"2026-12-11"}
 
 Point hebdo 
 
-[?] Voir d'après le tableau 
+[?] Voir d'après le tableau à cb monte le montant prévisionnel pour GEOTER (pro rata à l'année) 
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
