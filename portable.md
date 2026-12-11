@@ -1149,7 +1149,9 @@ updated: {"date":"2026-12-11"}
 -->
 # PH 2026.12.11
 
-Start writing here.
+Point hebdo 
+
+[?] Voir d'après le tableau 
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
