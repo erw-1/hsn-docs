@@ -1166,6 +1166,7 @@ Point hebdo
 
 SOS 
 [?]  du 18 au 23/01 ( 19 / 20 / 21 ) pour CS SPANC  // accès coupés tant que le PV n'est pas signé // bien expliquer qu'on fait evoluer l'outil 
+ [?] clarifier la question st remy pour les contrats les données 
  
 <!--pmd
 id: "notes-conflans"
