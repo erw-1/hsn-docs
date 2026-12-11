@@ -1176,8 +1176,8 @@ Point hebdo
 [?] d'où vient l'information comme quoi SOGEFI ne veut pas partir sur le sujet star'eaux?? 
 
 ==Passerelle ADS / ING70 // SOGEFI==  
-[?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
-[?] Faire le point sur Cart’ADS avec Olivier (où est-ce qu'on en est?). 
+[x] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
+[x] Faire le point sur Cart’ADS avec Olivier (où est-ce qu'on en est?). 
  
 ==SPANC (angoisse)==  
 [?] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.  
