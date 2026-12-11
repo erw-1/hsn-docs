@@ -1166,7 +1166,7 @@ Point hebdo
 [?] Vérifier s’il est possible d’afficher le chiffre correspondant à ce qui reste dans la légende.  
 
 ==Données fibre / Grace THD==    
-[?] Obtenir les données fibre au plus tôt, notamment en vue de la future RODP. 
+[?] Obtenir les données fibre au plus tôt, notamment en vue de la future RODP.   
 [?] Préciser, pour chaque câble, s’il est aérien ou souterrain, ainsi que le propriétaire de l’infrastructure.  
 
 ==Veille / standard national voirie==  
