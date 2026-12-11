@@ -1159,7 +1159,10 @@ Point hebdo
 [?] données fibre grace THD (le plus tôt c'est le mieux) ( à terme RODP) (statut du cable (aerien/sous terrain) et le propriétaire de l'infrastructure  
 [?] s'intéresser au standard national sur la voirie mis en place par l'ANCT (VEILLE)
 ??? d'où sort l'information que sogefi n'est pas op pour le standard star'eaux ???? @erwan  
-[?] 
+[?] clarifier devis pour integrer ing70 pour la paserelle ADS  
+[?]  cart'ADS ça dit quoi? voir avec olivier 
+
+
 
 
 <!--pmd
