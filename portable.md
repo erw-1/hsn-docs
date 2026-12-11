@@ -1164,7 +1164,8 @@ Point hebdo
 
 
 
-SOS [ ]  du 18 au 23 
+SOS 
+[?]  du 18 au 23/01 ( 19 / 20 / 21 ) pour CS SPANC 
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
