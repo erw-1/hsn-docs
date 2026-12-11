@@ -1155,6 +1155,7 @@ Point hebdo
 
 [?] Voir d'après le tableau à cb monte le montant prévisionnel pour GEOTER (pro rata à l'année) (estimation si tout le monde démarre depuis janvier 14 398 euros)  
 [?] Clarifier l'histoire des PV de recette avant le point du 17/12 (voir pour envoyer le 15 si possible) 
+[?] 
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
