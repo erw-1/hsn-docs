@@ -1153,21 +1153,27 @@ Point hebdo
 
 
 
-[?] Voir d'après le tableau à cb monte le montant prévisionnel pour GEOTER (pro rata à l'année) (estimation si tout le monde démarre depuis janvier 14 398 euros)  
-[?] Clarifier l'histoire des PV de recette avant le point du 17/12 (voir pour envoyer le 15 si possible)   
-[?] Gateway confirmer si tout est à jour ou pas et voir si on peut afficher le chiffre dans la légende de ce qui reste ou pas  
-[?] données fibre grace THD (le plus tôt c'est le mieux) ( à terme RODP) (statut du cable (aerien/sous terrain) et le propriétaire de l'infrastructure  
-[?] s'intéresser au standard national sur la voirie mis en place par l'ANCT (VEILLE)
-??? d'où sort l'information que sogefi n'est pas op pour le standard star'eaux ???? @erwan  
-[?] clarifier devis pour integrer ing70 pour la paserelle ADS  
-[?]  cart'ADS ça dit quoi? voir avec olivier 
-
-
-
-SOS 
-[?]  du 18 au 23/01 ( 19 / 20 / 21 ) pour CS SPANC  // accès coupés tant que le PV n'est pas signé // bien expliquer qu'on fait evoluer l'outil 
- [?] clarifier la question st remy pour les contrats les données  
- [?] faire le dossier accompagnement pour le sipr 
+?] D’après le tableau, calculer le montant prévisionnel pour GEOTER au prorata de l’année.[?] Estimation si tout le monde démarre en janvier : 14 398 €.
+==Recettes / PV==
+[?] Clarifier la situation des PV de recette avant le point du 17/12.[?] Voir s’il est possible de les envoyer le 15/12.
+==Gateway==
+[?] Confirmer si toutes les données sont à jour.[?] Vérifier s’il est possible d’afficher le chiffre correspondant à ce qui reste dans la légende.
+==Données fibre / Grace THD==
+[?] Obtenir les données fibre au plus tôt, notamment en vue de la future RODP.[?] Préciser, pour chaque câble, s’il est aérien ou souterrain, ainsi que le propriétaire de l’infrastructure.
+==Veille / standard national voirie==
+[?] Suivre le standard national sur la voirie mis en place par l’ANCT.
+==Standard STAR’Eaux / Sogefi==
+[?] Vérifier l’origine de l’information selon laquelle Sogefi ne serait pas opérateur du standard STAR’Eaux.[?] Faire le point avec Erwan.
+==Passerelle ADS / ING70==
+[?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.
+==Cart’ADS==
+[?] Faire le point sur Cart’ADS avec Olivier.
+==CS SPANC / SOS==
+[?] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.[?] Les accès restent coupés tant que le PV n’est pas signé.[?] Bien expliquer que l’outil évolue.
+==Saint-Rémy / contrats et données==
+[?] Clarifier la question concernant Saint-Rémy, les contrats et les données.
+==SIPR / accompagnement==
+[?] Préparer le dossier d’accompagnement pour le SIPR.
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
