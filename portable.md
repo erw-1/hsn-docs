@@ -1154,8 +1154,8 @@ Point hebdo
 
 
 ==Budget / GEOTER==  
-[?] D’après le tableau, calculer le montant prévisionnel pour GEOTER au prorata de l’année.  
-[?] Estimation si tout le monde démarre en janvier : 14 398 €.  
+[x] D’après le tableau, calculer le montant prévisionnel pour GEOTER au prorata de l’année.  
+[x] Estimation si tout le monde démarre en janvier : 14 398 €.  
 
 ==Recettes / PV==   
 [?] Clarifier la situation des PV de recette avant le point du 17/12.  
