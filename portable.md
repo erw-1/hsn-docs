@@ -1165,7 +1165,8 @@ Point hebdo
 
 
 SOS 
-[?]  du 18 au 23/01 ( 19 / 20 / 21 ) pour CS SPANC 
+[?]  du 18 au 23/01 ( 19 / 20 / 21 ) pour CS SPANC  // accès coupé tant que le PV n'est pas signé 
+
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
