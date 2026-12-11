@@ -1177,9 +1177,7 @@ Point hebdo
 
 ==Passerelle ADS / ING70 // SOGEFI==  
 [?] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
-
-==Cart’ADS==  
-[?] Faire le point sur Cart’ADS avec Olivier. 
+[?] Faire le point sur Cart’ADS avec Olivier (où est-ce qu'on en est?). 
  
 ==SPANC (angoisse)==  
 [?] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.  
