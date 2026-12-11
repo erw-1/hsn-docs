@@ -1191,7 +1191,7 @@ Point hebdo
 [?] Préparer le dossier d’accompagnement pour le SIPR.
 
 Créer un espace ressource de tutos spécifiques sur des features des applicatifs<br>
-Suite territoriale. SIPR, Geoter
+Suite territoriale. SIPR, Geoter, idéalement pour éviter le SAV, il faudrait les 
 <!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
