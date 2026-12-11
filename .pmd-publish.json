@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "index.html",
-      "hash": "f0da27a00b8ee71d48421d86cf7e45ef60c02e219c2d6de2e3d6b5bb4cc5ef62",
-      "git": "a95277a0ad784365d87774d2f423aee98ffcb424"
+      "hash": "271f2fb24ecab3f8cef32738eed66e6293c559699b1bcbfe8bea7097a5b7ce21",
+      "git": "d7ff47f1efdcb93e18dce48db7c6709d3758b6df"
     },
     {
       "path": ".nojekyll",
@@ -12,14 +12,14 @@
       "git": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
     },
     {
-      "path": "pmd-reader-dist/reader-4f1951cb6a4933a3.css",
-      "hash": "4f1951cb6a4933a3c862a8b3843b8fba39fdb75b30c1ca6266af2096cf6d46ec",
-      "git": "66f2013847339f1f1630113adab3219fd50f8bdc"
+      "path": "pmd-reader-dist/reader-7178dbfde0661e68.css",
+      "hash": "7178dbfde0661e68024441424706fa339554a82f38a8ae111394e962ba78188e",
+      "git": "f9e682494ed8e5338360a5f0d687848e1927257d"
     },
     {
-      "path": "pmd-reader-dist/reader-88a9a68dd8538d92.js",
-      "hash": "88a9a68dd8538d92ea4144841cc30361997f1a7b70ce2199d201af4dcc837351",
-      "git": "22a58e2dec6de9884349e105006e75bf5d220d9b"
+      "path": "pmd-reader-dist/reader-270d26860dab75dd.js",
+      "hash": "270d26860dab75dd48a79d799b05109b0fd4b7d0cc25798a43586df8df879607",
+      "git": "4af7d217fe397fb80b01342d1c7b69865650d40c"
     },
     {
       "path": "robots.txt",
@@ -28,8 +28,8 @@
     },
     {
       "path": "sitemap.xml",
-      "hash": "89509c5a29824ea58d06896606299b7c82b5009a4cb2e29f9e3dd5d400db9d00",
-      "git": "fb54b8407058a9845d1b04c06b4a502c854d3b60"
+      "hash": "e1d77fc668a3bfee815b28e908994683546c58327ad3559115d4c621f92fd8b9",
+      "git": "448b0f555c80f7f8565388f4bf9321fc40a81165"
     },
     {
       "path": "site.webmanifest",
@@ -48,8 +48,8 @@
     },
     {
       "path": "portable.md",
-      "hash": "8d9d9f6c42168670d40c9089e0aac817793c14c70d9532aaa1df9ee63a917c70",
-      "git": "9e87f798cd4cd938c750561a0592825baaffe609"
+      "hash": "1905611da326eb55b52da0ce39ab0cf06ccc87d7a7dbeaeb05285a60b581baa5",
+      "git": "99947b27326eec0ab0a064b8bba1d1b31f8c4494"
     },
     {
       "path": "assets/emojis/lien_hsf_confiance_faible.webp",
@@ -267,17 +267,27 @@
       "git": "7172a20d02a6d2df3c8cd12f6ed1bbf426100fee"
     },
     {
+      "path": "assets/screen_recording_20261204_163228_samsung_browser.mp4",
+      "hash": "8e5dc1de968bb09d1e45aaad577413a75152186aa14adbf0b11a890f8f7b4321",
+      "git": "438be131b129a5a970a5d147d66bb21e36460057"
+    },
+    {
+      "path": "assets/screen_recording_20261204_164614_samsung_browser.mp4",
+      "hash": "b45c12d71ef8e89fa3aa245603832bbee8149661e57d337ff972cc7e600390b4",
+      "git": "7386d4a09141ff0d70f11686b95b6b1495d54558"
+    },
+    {
       "path": "assets/screenshot_20261104_113633_samsung_browser.jpg",
       "hash": "4ebaeb8f218425542f2fb31d39e6dfe515e828598adfc463039aae510934a637",
       "git": "b9f0323c966454956b071b63cf8cb59158bb78bd"
     },
     {
-      "path": "assets/screenshot_20261204_161857_samsung_browser.jpg",
+      "path": "assets/screenshot_20261204_161857_samsung_browser-2.jpg",
       "hash": "21045ec7840526014f140c1802ecedf9c88a76a7778dc300fb2f348be04e42f0",
       "git": "29f5b825c9341ea0b3f3b83e4d29f830660b90fc"
     },
     {
-      "path": "assets/screenshot_20261204_161857_samsung_browser-2.jpg",
+      "path": "assets/screenshot_20261204_161857_samsung_browser.jpg",
       "hash": "21045ec7840526014f140c1802ecedf9c88a76a7778dc300fb2f348be04e42f0",
       "git": "29f5b825c9341ea0b3f3b83e4d29f830660b90fc"
     },
@@ -292,9 +302,9 @@
       "git": "fb499e7b857ea976a5956425727fe931eadd1db5"
     },
     {
-      "path": "assets/screen_recording_20261204_163228_samsung_browser.mp4",
-      "hash": "8e5dc1de968bb09d1e45aaad577413a75152186aa14adbf0b11a890f8f7b4321",
-      "git": "438be131b129a5a970a5d147d66bb21e36460057"
+      "path": "assets/screenshot_20261204_163909_samsung_browser.jpg",
+      "hash": "ba2ec8becd66b8a2f1c0682f77b7a25ba787b5a8c60956b6a1705539db08fece",
+      "git": "fa55f96425455334f38fa9306c1da521c68f7c2d"
     },
     {
       "path": "assets/screenshot_20261204_163916_samsung_browser.jpg",
@@ -302,24 +312,14 @@
       "git": "76ce84c36b06aef46ecbc29967b0ac56f497929a"
     },
     {
-      "path": "assets/screenshot_20261204_163909_samsung_browser.jpg",
-      "hash": "ba2ec8becd66b8a2f1c0682f77b7a25ba787b5a8c60956b6a1705539db08fece",
-      "git": "fa55f96425455334f38fa9306c1da521c68f7c2d"
-    },
-    {
-      "path": "assets/screenshot_20261204_164427_samsung_browser.jpg",
-      "hash": "9208eed01cdec3607e158dec857c6186a57a21098989c11dbcf3097717746d03",
-      "git": "a86a21f2ea69ac956e29eb76c95e3fe5bfb99b40"
-    },
-    {
       "path": "assets/screenshot_20261204_164401_samsung_browser.jpg",
       "hash": "0e7ec911e59e0002d06772c84ef78726abb887877c7f182eea0f8bea73bd9dea",
       "git": "2c991411eda900083679f5240b6fcc0011ade307"
     },
     {
-      "path": "assets/screen_recording_20261204_164614_samsung_browser.mp4",
-      "hash": "b45c12d71ef8e89fa3aa245603832bbee8149661e57d337ff972cc7e600390b4",
-      "git": "7386d4a09141ff0d70f11686b95b6b1495d54558"
+      "path": "assets/screenshot_20261204_164427_samsung_browser.jpg",
+      "hash": "9208eed01cdec3607e158dec857c6186a57a21098989c11dbcf3097717746d03",
+      "git": "a86a21f2ea69ac956e29eb76c95e3fe5bfb99b40"
     }
   ]
 }

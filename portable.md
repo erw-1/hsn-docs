@@ -1141,6 +1141,15 @@ reprogrammer les différentes thématiques
 
 
 <!--pmd
+id: "new-page-16"
+title: "New page"
+parent: "points-hebdo"
+updated: {"date":"2026-12-11"}
+-->
+# New page
+
+Start writing here.
+<!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
 parent: "déplacements"
