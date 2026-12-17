@@ -923,11 +923,11 @@ Proposition Antho :
 - périmètre "objet"
 - périmètre "géométrique"
 
-Domaines basés sur une liste de code insee : évolutifs 
+Domaines basés sur une liste de code INSEE : évolutifs 
 Nouveau domaines 
 
 Fiche navette :<br>
-- domaine basés sur une liste de codes insee
+- domaine basés sur une liste de codes INSEE
 - Quels applicatifs
 - Code SIREN
 <!--pmd
