@@ -964,9 +964,15 @@ Suite au webinaire :
 ## SITUATION ARAMIS ACTUELLE : Niveaux d'information et de filtres
 
 **INSEE** (filtre les entités d'une couche).<br><br>
+
 ++Forme++ : champ "insee" dans une couche. Chaque entité d'une couche se fait filtrer géographiquement par son code INSEE géographiquement par rapport au périmètre de la commune correspondante.<br><br>
+
 ++Usage++ : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
+
+++Problèmes++ :
+
+Exemple :
 
 :::figure Configuration d'un utilisateur
 ![image-15](assets/image-15.png)
