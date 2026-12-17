@@ -968,8 +968,8 @@ Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmè
 
 On peut attribuer plusieurs communes à un utilisateur via
 
-Organisation (associée à un logo): 
-Usage : 
+Organisation (associée à des ): 
+Usage : sert à ajouter 
 
 OK pour filtre géométrique à la commune  
 Propriété : aujourd'hui elle existe à travers le profil  
