@@ -925,6 +925,10 @@ Proposition Antho :
 
 Domaines basés sur une liste de code insee : évolutifs 
 Nouveau domaines 
+
+Fiche navette :<br>
+- domaine basés sur une liste de codes insee
+- Code SIRET
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
