@@ -97,6 +97,8 @@ venn-beta
 ```
 
 
+On est volontaires pour être bêtatesteurs de Aramis v3
+
 
 <!--pmd
 id: "communes-hsn"
