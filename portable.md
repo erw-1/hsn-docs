@@ -1454,6 +1454,14 @@ Bug :
 
 
 We could connect disconnected line numbers with a line of do or something
+
+
+Stresstests still very different from actual previewed content in live 
+
+![image-21](assets/image-21.png)
+
+
+
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
