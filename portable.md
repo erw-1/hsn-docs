@@ -25,10 +25,10 @@ updated: {"date":"2026-12-17"}
 
 
 > Objectif :  
-Il faut que les utilisateurs puissent voir leur données 
+Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.
 
 
-## SITUATION ARAMIS ACTUELLE : Niveaux d'information et de filtres
+## SITUATION SOGEFI ACTUELLE : Niveaux d'information et de filtres
 
 **INSEE** (filtre les entités d'une couche).
 
