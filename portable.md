@@ -979,7 +979,6 @@ venn-beta
   set appli["Applicatif (LISTE SPANC,etc)"]
   union insee,proprio,appli["Tout"]
 ```
-
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
