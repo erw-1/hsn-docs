@@ -24,6 +24,8 @@ updated: {"date":"2026-12-17"}
 # Synchronisation des filtres Eridanis / Sogefi pour les couches "API"
 
 
+Les ap
+
 > ## Objectif :  
 Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.  
 L'objectif est que les données soient mutualisées pour tous les utilisateurs : une couche par niveau d'information d'un applicatif, dont les entités.<br><br>
