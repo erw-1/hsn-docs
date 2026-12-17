@@ -43,7 +43,7 @@ attribut
 **INSEE** (filtre les entités d'une couche).
 
 ++Forme++ : champ `insee` dans une couche et liste de code INSEE pour chaque utilisateur.  
-Chaque entité d'une couche se fait filtrer géographiquement quand son code INSEE rentre dans la liste des codes INSEE de l'utilisateur qui y accède.
+Chaque entité d'une couche se fait filtrer quand son code INSEE rentre dans la liste des codes INSEE de l'utilisateur qui y accède. Une couche qui n'a pas de champ `insee` ne se fait pas filtrer.
 
 ++Usage++ : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
