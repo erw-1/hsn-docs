@@ -112,8 +112,9 @@ CR :
 
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points.
 
-- Organisations : notre demande de développement pour l'ajout des "organisation" (E1138767), qui permettent d'ajouter des logos des organisations aux impressions pour nos utilisateurs, ainsi que de regrouper nos utilisateurs par organisation dans 
-- SIDEC effectivement dans la même configuration que nous, on va leur présenter 
+- Organisations : notre demande de développement pour l'ajout des "organisation" (E1138767), qui permettent d'ajouter des logos des organisations aux impressions pour nos utilisateurs, ainsi que de regrouper nos utilisateurs par organisation dans le tableau
+
+- Ils nous ont confirmé que le SIDEC avait effectivement la même configuration que nous, je vais organiser un point avec Guillaume Malatère 
 
 <!--pmd
 id: "communes-hsn"
