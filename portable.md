@@ -103,11 +103,11 @@ CR :
     - On est volontaires pour être bêtatesteurs de Aramis v3
 
 - Procédure en cas de mise à jour de l'interface : Sogefi sait maintenant qu'il faut nous prévenir AVANT la mise en prod des mises à jour affectant l'interface.
-    - Témoignage des agents des collectivités "perdus" devant la nouvelle interface
+    - Témoignages transmis des agents des collectivités "perdus" devant la nouvelle interface
 
 - Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
     - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils **nomcomcom** + **majic** + **spanc**
-    - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil **nomcomcom_majic_spanc** par exemple
+    - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil **nomcomcom_majic_spanc** par exemple, ce qui démultiplie le nombre de profil en fonction des possibilités de notre catalogue / nos domaines / nos permissions. La création des p 
     - Un utilisateur doit changer de profil au chargement de Géoter s'il en a plusieurs, ce n'est donc pas une solution ergonomique 
 
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables 
