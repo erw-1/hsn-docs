@@ -975,6 +975,9 @@ Profil (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
 
 ![image-5](assets/image-5.png)
 
+
+---
+
 OK pour filtre géométrique à la commune  
 Propriété : aujourd'hui elle existe à travers le profil  
 Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de profils
