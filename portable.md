@@ -26,6 +26,7 @@ updated: {"date":"2026-12-17"}
 
 > Objectif :  
 Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.
+Leurs données
 
 
 ## SITUATION SOGEFI ACTUELLE : Niveaux d'information et de filtres
@@ -37,8 +38,7 @@ Il faut que les utilisateurs puissent voir leur données et seulement leur donn�
 ++Usage++ : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
 
-++Problèmes++ :  
-Exemple : LURE / CC Pays de Lure
+++Limites++ : 
 
 :::figure Configuration d'un utilisateur et de ses communes
 ![image-15](assets/image-15.png)
@@ -53,7 +53,8 @@ Une organisation n'est actuellement pas liée à un filtre sur les données ou s
 Profil : (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
 
 
-
+La communauté de communes du pays de Lure va voir les données de Lure 
+Exemple : LURE / CC Pays de Lure
 
 ---
 
