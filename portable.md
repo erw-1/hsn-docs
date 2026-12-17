@@ -107,9 +107,9 @@ CR :
     - Témoignage des agents des collectivités "perdus" devant la nouvelle interface
 
 - Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
-    - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils nomcomcom + majic + spanc
-    - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil nomcomcom_majic_spanc par exemple
-- Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables  
+    - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils **nomcomcom** + **majic** + **spanc**
+    - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil **nomcomcom_majic_spanc** par exemple
+- Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables 
 - Organisations : notre demande de développement pour  
 - Sidec effectivement dans la même configuration que nous, on va leur présenter 
 
