@@ -916,8 +916,12 @@ updated: {"date":"2026-12-17"}
 Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par 
 
 Problème gestion des droits sur Eridanis : 
-- obligé de mixer des périmètres de propriété et des périmètres de propriété
+- obligé de mixer des périmètres de propriété et des périmètres de propriété : comme aramis
 - Impossible de créer ses propres périmètres 
+
+Proposition Antho : 
+- périmètre "objet"
+- périmètre "
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
