@@ -915,7 +915,7 @@ updated: {"date":"2026-12-17"}
  
 Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par 
 
-
+Problème gestion des droits sur Eridanis :  
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
