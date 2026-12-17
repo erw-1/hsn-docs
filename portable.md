@@ -989,11 +989,19 @@ Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de pro
 ```mermaid
 venn-beta
   title "Filtres de la données : qui voit quoi"
-  set insee["Commune (INSEE)"]
-  set orga["Organisation (SIRET)"]
-  set proprio["Propriété donnée"]
-  set appli["Applicatif (LISTE SPANC,etc)"]
+  set insee["Commune (geo)"]
+  set orga["Organisation (geo)"]
+  set proprio["Propriété (data)"]
+  set appli["Applicatif (data)"]
   union insee,proprio,orga,appli["Tout"]
+```
+
+```mermaid
+venn-beta
+  title "Idéalement"
+  set geo["Filtres géographiques"]
+  set data["Filtres sur les données"]
+  union geo,data["Vue utilisateur"]
 ```
 
 <!--pmd
