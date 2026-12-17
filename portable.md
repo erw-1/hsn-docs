@@ -1890,9 +1890,9 @@ Aliases: layer
 
 ==SIG== : Un ensemble de données géographiques que l’on peut afficher sur une carte.  
 Par exemple dans le cadastre, les parcelles sont une couches. Les sections en sont une autre.<br>
-Une couche peut être<br>
+Une couche peut être : 
 - vectorielle quand elle présente des formes géométriques (point / ligne / polygone).
-- 
+- raster quand elle présente une image (scan de plan, image satellite)
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
