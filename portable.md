@@ -1391,7 +1391,7 @@ updated: {"date":"2026-12-17"}
 -->
 # feedback 171226
 
-Glossaire dans le reader, possibilité de cliquer "ne plus afficher" sur les définitions qu'on a assimilé, dans le floating UI de la definition. Faire cela ne fait plus l'underline, mais garde la défi
+Glossaire dans le reader, possibilité de cliquer "ne plus afficher" sur les définitions qu'on a assimilé, dans le floating UI de la definition. Faire cela ne fait plus l'underline, mais garde la définition dans le glossaire
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
