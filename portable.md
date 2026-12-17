@@ -990,7 +990,8 @@ Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de pro
 venn-beta
   title "Filtres de la données : qui voit quoi"
   set insee["Commune (INSEE)"]
-  set proprio["Propriété (SIREN)"]
+  set orga["Organisation (SIRET)"]
+  set proprio["Propriété donnée"]
   set appli["Applicatif (LISTE SPANC,etc)"]
   union insee,proprio,appli["Tout"]
 ```
