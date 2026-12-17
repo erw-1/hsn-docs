@@ -1884,6 +1884,8 @@ Par exemple, une parcelle est représentée par un polygone et décrite par son 
 ## champ
 
 ==SIG== : un champ est une colonne de la table attributaire qui contient les valeurs d’un même attribut pour les différentes entités. Par exemple, le champ « Superficie » contient la superficie de chaque parcelle.
+
+## couche
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
