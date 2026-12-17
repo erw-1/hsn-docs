@@ -959,7 +959,23 @@ Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 
 
 ==Notes point Sogefi==
-Suite au webinaire :  
+Suite au webinaire : 
+
+
+
+INSEE (: OK pour filtre géométrique à la commune
+Propriété : 
+Applicatif : 
+
+```mermaid
+venn-beta
+  title "Filtres de la données : qui voit quoi"
+  set insee["Commune (INSEE)"]
+  set proprio["Propriété (SIREN)"]
+  set appli["Applicatif (LISTE SPANC,etc)"]
+  union insee,proprio,appli["Tout"]
+```
+
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
