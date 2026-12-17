@@ -1879,7 +1879,11 @@ Par exemple, une parcelle est représentée par un polygone et décrite par son 
 
 ## attribut
 
-==SIG== : un attribut est une donnée d’une entité. Dans couche, chaque ligne correspond à une entité et chaque colonne, appelée champ, correspond à un attribut. La cellule contient la valeur de l’attribut pour cette entité. Par exemple, pour une parcelle, le champ « Superficie » d'une entité peut contenir la valeur « 850 m² ».
+==SIG== : un attribut est une donnée d’une entité. Dans une couche, chaque ligne correspond à une entité et chaque colonne, appelée champ, correspond à un attribut. La cellule contient la valeur de l’attribut pour cette entité. Par exemple, pour une parcelle, le champ « Superficie » d'une entité peut contenir la valeur « 850 m² ».
+
+## champ
+
+==SIG== : un champ est une colonne de la table attributaire qui contient les valeurs d’un même attribut pour les différentes entités. Par exemple, le champ « Superficie » contient la superficie de chaque parcelle.
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
