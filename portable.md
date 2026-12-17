@@ -26,7 +26,12 @@ updated: {"date":"2026-12-17"}
 
 > Objectif :  
 Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.  
-L'objectif est que les données soient mutualisées : une couche par thématique ou applicatif.
+L'objectif est que les données soient mutualisées : une couche par thématique ou applicatif.  
+Les entités de cette couche doivent ensuite être filtrées en fonction de quatre niveaux d'informations :
+> - La commune
+> - L'organisation
+> - La propriété de la donnée
+ 
 
 
 
