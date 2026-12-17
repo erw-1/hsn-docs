@@ -99,8 +99,9 @@ venn-beta
 
 On est volontaires pour être bêtatesteurs de Aramis v3
 Pas de mise à jour majeure au niveau fonctionnel de Aramis
-On un utilisateur peut maintenant avoir plusieurs profils 
-Sidec effectivement dans 
+On un utilisateur peut maintenant avoir plusieurs profils
+Demande de filtre par attribut (propriétaires / domaines / applicatifs) 
+Sidec effectivement dans la même configuration que nous  
 
 <!--pmd
 id: "communes-hsn"
