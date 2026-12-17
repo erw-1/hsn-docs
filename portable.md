@@ -1863,6 +1863,8 @@ updated: {"date":"2026-12-17"}
 -->
 # Glossaire
 
+%% Drone %%
+
 ## BVLOS
 Aliases: Beyond visual line of sight
 
@@ -1872,7 +1874,9 @@ Flight performed outside direct visual line of sight.
 
 Appareil capable de s'élever et de circuler dans l'atmosphère terrestre.
 
-## entités
+%% SIG %%
+
+## Entité
 Aliases: feature
 
 ==SIG== : objet géographique d’une couche vectorielle, représenté par une géométrie (point, ligne ou polygone) et décrit par des attributs. Une parcelle est une entité représentée par un polygone.
