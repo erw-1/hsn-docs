@@ -932,6 +932,11 @@ Fiche navette :<br>
 - domaine de propriété des capteurs 
 - Quels applicatifs
 - Code SIREN
+
+Fiche navette domaine : 
+Fiche navette métier : 
+
+Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
