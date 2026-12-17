@@ -16,17 +16,17 @@ Ceci est un projet de test pour commencer à faire une base de connaissance tout
 
 <!--pmd
 id: "d"
-title: "Synchronisation des filtres Eridanis / Sogefi"
+title: "Synchronisation des filtres Eridanis / Sogefi pour les couches \"API\""
 parent: "home"
 aliases: ["new-page-13"]
 updated: {"date":"2026-12-17"}
 -->
-# Synchronisation des filtres Eridanis / Sogefi
+# Synchronisation des filtres Eridanis / Sogefi pour les couches "API"
 
 
 > Objectif :  
 Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.  
-L'objectif est que les données soient mutualisées : une couche par thématique ou applicatif.  
+L'objectif est que les données soient mutualisées pour tous les utilisateurs : une couche par niveau d'information d'un applicatif.  
 Les entités de cette couche doivent ensuite être filtrées en fonction de quatre niveaux d'informations :
 > - La commune
 > - L'organisation
