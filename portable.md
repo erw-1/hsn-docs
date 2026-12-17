@@ -98,6 +98,7 @@ venn-beta
 
 
 On est volontaires pour être bêtatesteurs de Aramis v3
+Pas de mise à jour majeure au niveau fonctionnel de Aramis
 
 
 <!--pmd
