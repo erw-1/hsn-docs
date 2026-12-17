@@ -102,7 +102,6 @@ CR :
     - Il y a tout de même quelques des améliorations au niveau de l'ergonomie dans la configuration des couches
     - On est volontaires pour être bêtatesteurs de Aramis v3
 
-
 - Procédure en cas de mise à jour de l'interface : Sogefi sait maintenant qu'il faut nous prévenir AVANT la mise en prod des mises à jour affectant l'interface.
     - Témoignage des agents des collectivités "perdus" devant la nouvelle interface
 
@@ -110,9 +109,11 @@ CR :
     - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils **nomcomcom** + **majic** + **spanc**
     - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil **nomcomcom_majic_spanc** par exemple
     - Un utilisateur doit changer de profil au chargement de Géoter s'il en a plusieurs, ce n'est donc pas une solution ergonomique 
+
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables 
+
 - Organisations : notre demande de développement pour  
-- Sidec effectivement dans la même configuration que nous, on va leur présenter 
+- SIDEC effectivement dans la même configuration que nous, on va leur présenter 
 
 <!--pmd
 id: "communes-hsn"
