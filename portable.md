@@ -43,7 +43,7 @@ attribut
 **INSEE** (filtre les entités d'une couche).
 
 ++Forme++ : champ `insee` dans une couche et liste de code INSEE pour chaque utilisateur.  
-Chaque entité d'une couche se fait filtrer quand son code INSEE rentre dans la liste des codes INSEE de l'utilisateur qui y accède. Une couche qui n'a pas de champ `insee` ne se fait pas filtrer.
+Chaque entité d'une couche s'affiche quand son code INSEE rentre dans la liste des codes INSEE de l'utilisateur qui y accède. Une couche qui n'a pas de champ `insee` ne se fait pas filtrer.
 
 ++Usage++ : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
@@ -1382,6 +1382,16 @@ You must credit the original creator(s) and preserve all copyright notices and t
 
 Provided “as is”, without warranty. To the extent permitted by law, the authors accept no liability.
 ```
+<!--pmd
+id: "bouton"
+title: "feedback 171226"
+parent: "feedback_appli"
+aliases: ["new-page-18"]
+updated: {"date":"2026-12-17"}
+-->
+# feedback 171226
+
+Glossaire dans le reader, possibilité de cliquer "ne plus afficher" sur les définitions qu'on a assimilé, dans le floating UI de la definition. Faire cela ne fait plus l'underline
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
