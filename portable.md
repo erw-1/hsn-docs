@@ -968,8 +968,10 @@ Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmè
 
 On peut attribuer plusieurs communes à un utilisateur via
 
-Organisation (associée à des ): 
-Usage : sert à ajouter 
+Organisation (ne filtre rien).
+Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.
+
+![image-5](assets/image-5.png)
 
 OK pour filtre géométrique à la commune  
 Propriété : aujourd'hui elle existe à travers le profil  
