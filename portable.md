@@ -909,7 +909,10 @@ updated: {"date":"2026-12-17"}
 -->
 # point gestion droit plateforme + autre
 
-Besoin da faire avancer le sujet "scope / commune" avec sogefi 
+> [!CAUTION]
+> Besoin da faire avancer le sujet "scope / commune" avec sogefi
+
+ 
 
 
 <!--pmd
