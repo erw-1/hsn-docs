@@ -112,7 +112,7 @@ CR :
 
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points.
 
-- Organisations : notre demande de développement pour  
+- Organisations : notre demande de développement pour l'ajout des "organisation" 
 - SIDEC effectivement dans la même configuration que nous, on va leur présenter 
 
 <!--pmd
