@@ -119,7 +119,7 @@ CR :
 
 - Organisations : notre demande de développement pour l'ajout des "organisation" (E1138767), qui permettent d'ajouter des logos des organisations aux impressions pour nos utilisateurs, ainsi que de regrouper nos utilisateurs par organisation dans le tableau n'est pas présente dans Aramis v3 ou Géoter "v2". Nous avons notifié ce manque dans le nouvel environnement et ils ont concédé que la montée de version ne devait pas être une régression pour nos usages.
 
-- Demande d'ajout de "filtres par attribut", au delà de l'INSEE (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points. Ils sont maintenant au courant de notre besoin pour pouvoir faire correspondre les vues Ouranos / couches API Géoter. Je vais animer un atelier technique avec un exemple de données pour connaitre la faisabilité.
+- Demande d'ajout de "filtres par attribut", au delà de l'INSEE (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points. Ils sont maintenant au courant de notre besoin pour pouvoir faire correspondre les vues Ouranos / couches API Géoter. Je vais animer un atelier technique avec Sogefi, avec un exemple de données pour connaitre la faisabilité de cette demande.
 
 - Ils nous ont confirmé que le SIDEC avait effectivement la même configuration que nous, je vais organiser un point avec Guillaume Malaterre pour voir si on peut brainstormer et grouper cette demande.
 
