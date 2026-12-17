@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "index.html",
-      "hash": "72699c1d1b31a4076252092426f13f7088cf05c3f8c840c917e89196615fecc3",
-      "git": "9678fdc92f47a4474c822716ee65b9d1c4426d3a"
+      "hash": "deea53f8e4fb9fcea4edf3f29df04c5f6d40ba05291c1b12d46fdf72fe3a134b",
+      "git": "8419ba8992c0ccd4804983aa116fb4b386ca14af"
     },
     {
       "path": ".nojekyll",
@@ -183,8 +183,8 @@
     },
     {
       "path": "portable.md",
-      "hash": "067fc05a1effa6511b17e4e04a963e7eba5a58fe3e1a8625f81836dda177bc95",
-      "git": "ddfffdce42d7eb1f7e1795eba749bdb3baa4c557"
+      "hash": "ce63a631a7fff331a8b5b059d122ea78cfe67075f3766f53b551dd7a4b916be1",
+      "git": "dadd054fd1291da173d6ee579293935a83ca369c"
     },
     {
       "path": "assets/emojis/lien_hsf_confiance_faible.webp",
@@ -397,11 +397,6 @@
       "git": "50824fcbe7fdf673e0c6cb66e871990fbda1ef6a"
     },
     {
-      "path": "assets/petgeo-2.glb",
-      "hash": "f602f44fcd27b700c76519453eef82a8a9c34a6753a5a02b3c3a03e195acf187",
-      "git": "7172a20d02a6d2df3c8cd12f6ed1bbf426100fee"
-    },
-    {
       "path": "assets/petgeo.glb",
       "hash": "f602f44fcd27b700c76519453eef82a8a9c34a6753a5a02b3c3a03e195acf187",
       "git": "7172a20d02a6d2df3c8cd12f6ed1bbf426100fee"
@@ -460,6 +455,11 @@
       "path": "assets/screenshot_20261204_164427_samsung_browser.jpg",
       "hash": "9208eed01cdec3607e158dec857c6186a57a21098989c11dbcf3097717746d03",
       "git": "a86a21f2ea69ac956e29eb76c95e3fe5bfb99b40"
+    },
+    {
+      "path": "assets/petgeo-2.glb",
+      "hash": "f602f44fcd27b700c76519453eef82a8a9c34a6753a5a02b3c3a03e195acf187",
+      "git": "7172a20d02a6d2df3c8cd12f6ed1bbf426100fee"
     }
   ]
 }
