@@ -109,6 +109,8 @@ CR :
     - Pas de "vues par défaut" avec des couches définies par utilisateur.
     - Pas de lien de partage avec les couches activées en paramètre
     - Pas de légende sur sur le module collection 
+    - Pas de filtre cartographique avec le requêteur
+    - Pas de support de flux WFS (standard SIG)
 
 - Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
     - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils **nomcomcom** + **majic** + **spanc**
