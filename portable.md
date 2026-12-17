@@ -963,9 +963,9 @@ Suite au webinaire :
 
 
 
-INSEE (: OK pour filtre géométrique à la commune
+INSEE (filtre les entités): OK pour filtre géométrique à la commune
 Propriété : aujourd'hui elle existe à travers le profil
-Applicatif : 
+Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de profils
 
 ```mermaid
 venn-beta
