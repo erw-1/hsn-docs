@@ -911,7 +911,7 @@ updated: {"date":"2026-12-17"}
 
 > [!CAUTION]
 > Besoin da faire avancer le sujet "scope / commune" avec sogefi
-> Faire matcher les besoin de gestion des 
+> Faire matcher les besoins de gestion des 
 
  
 Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par 
@@ -933,8 +933,8 @@ Fiche navette :<br>
 - Quels applicatifs
 - Code SIREN
 
-Fiche navette domaine : 
-Fiche navette métier : 
+Fiche navette domaine 
+Fiche navette métier
 
 
 Proposition : administrateur
