@@ -110,7 +110,7 @@ CR :
     - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil **nomcomcom_majic_spanc** par exemple, ce qui démultiplie le nombre de profil en fonction des possibilités de notre catalogue / nos domaines / nos permissions. La création des profils est manuelle. 
     - Un utilisateur doit changer de profil au chargement de Géoter s'il en a plusieurs, ce n'est donc pas une solution ergonomique 
 
-- Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire 
+- Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points.
 
 - Organisations : notre demande de développement pour  
 - SIDEC effectivement dans la même configuration que nous, on va leur présenter 
