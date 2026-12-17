@@ -104,8 +104,10 @@ CR :
 
 
 - Procédure en cas de mise à jour de l'interface : Sogefi sait maintenant qu'il faut nous prévenir AVANT la mise en prod des mises à jour affectant l'interface.
-    - Témoignage des agents des collectivités perdus 
-- On un utilisateur peut maintenant avoir plusieurs profils
+    - Témoignage des agents des collectivités "perdus" devant la nouvelle interface
+
+- Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
+    - 
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables  
 - Organisations : notre demande de développement pour  
 - Sidec effectivement dans la même configuration que nous, on va leur présenter 
