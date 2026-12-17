@@ -24,7 +24,7 @@ updated: {"date":"2026-12-17"}
 # Synchronisation des filtres Eridanis / Sogefi pour les couches "API"
 
 
-Les couches des applicatifs de geo70.fr sont basculées sur la cartographie web générale de HSN, Géoter via API, avec possibilité de pipeline ETL avant intégration. geo70.fr, développé par Eridanis, permet à des utilisateurs de souscrire à des applicatifs, ces applicatifs présentent ensuite des données qui sont filtrées selon leur commune, leur organisation, ou la propriété des objets présentés.<br>
+Les couches des applicatifs de geo70.fr sont basculées sur la cartographie web générale de HSN, "Géoter" via API, avec possibilité de pipeline ETL avant intégration. geo70.fr, développé par Eridanis, permet à des utilisateurs de souscrire à des applicatifs, ces applicatifs présentent ensuite des données qui sont filtrées selon leur commune, leur organisation, ou la propriété des objets présentés.<br>
 
 Ces données doivent être versées sur Mon territoire carto, un outil qui ne permet de filtrer que l'arbre des couches avec des profils attribués à des utilisateurs (un profil par utilisateur) et de filtrer les entités d'une couche que avec un filtre attributaire si la couche a un champ `insee`. Les utilisateurs peuvent avoir un ou plusieurs codes insee. Les entités n'ont qu'un code insee.<br>
 
