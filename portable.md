@@ -101,7 +101,7 @@ CR :
 - Pas de mise à jour majeure au niveau fonctionnel de Aramis
 - On un utilisateur peut maintenant avoir plusieurs profils
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables  
-- Organisations : la demande de développement  
+- Organisations : la demande de développement pour  
 Sidec effectivement dans la même configuration que nous, on va leur présenter 
 
 <!--pmd
