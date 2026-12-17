@@ -1859,9 +1859,8 @@ console.log('portable.md');
 id: "km_glossary"
 title: "Glossaire"
 kind: "glossary"
-updated: {"date":"2026-10-28"}
+updated: {"date":"2026-12-17"}
 -->
-
 # Glossaire
 
 ## BVLOS
@@ -1872,6 +1871,10 @@ Flight performed outside direct visual line of sight.
 ## aéronef
 
 Appareil capable de s'élever et de circuler dans l'atmosphère terrestre.
+
+## entités
+
+Définition SIG : une entité est un objet géolocalisé, représenté par une géométrie (point, ligne ou polygone) et décrit par des attributs. Par exemple, une parcelle est représentée par un polygone et décrite par son numéro cadastral et sa superficie.
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
