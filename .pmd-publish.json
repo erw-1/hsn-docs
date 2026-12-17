@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "index.html",
-      "hash": "501f1e8008777c81f8b07cad6a4e30a690c4ef28694e067236750679e61e2eb9",
-      "git": "9b0dfc53f773189739b891c631f48ab84810fc7b"
+      "hash": "c90b9a266f3daa4f5ca39d5bcf7cc2ffadcce1bae56159224c54089db56a878a",
+      "git": "d723f4c77c45eb16f6e67b5227638ad9cae89438"
     },
     {
       "path": ".nojekyll",
@@ -183,8 +183,8 @@
     },
     {
       "path": "portable.md",
-      "hash": "19f1ffa7d0e195cec3666984c44852e066263656a820a4b51f0a7dbc2fa77c06",
-      "git": "e819ef829056b8c6be4f36f21d49791d452d238f"
+      "hash": "a18e43a106c4ff3fc11b39a3d165d91bca83002370875e18a4eb34d68f0c7965",
+      "git": "c8ecc3f1b44ac825e5028916a56193df8057ed94"
     },
     {
       "path": "assets/emojis/lien_hsf_confiance_faible.webp",
