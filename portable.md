@@ -874,6 +874,14 @@ updated: {"date":"2026-10-28"}
 -->
 
 <!--pmd
+id: "réunions"
+title: "Réunions"
+parent: "communication"
+kind: "folder"
+updated: {"date":"2026-11-06"}
+-->
+
+<!--pmd
 id: "déplacements"
 title: "Déplacements"
 parent: "communication"
@@ -883,25 +891,36 @@ updated: {"date":"2026-11-06"}
 -->
 
 <!--pmd
-id: "réunions"
-title: "Réunions"
-parent: "communication"
+id: "points-hebdo"
+title: "Points Hebdo"
+parent: "réunions"
 kind: "folder"
+aliases: ["new-page-5"]
 updated: {"date":"2026-11-06"}
 -->
 
 <!--pmd
-id: "new-simple-folder"
-title: "New simple folder"
+id: "réunion-ia-data"
+title: "Réunion IA Data"
 parent: "réunions"
 kind: "folder"
+aliases: ["new-page-8"]
+updated: {"date":"2026-11-23"}
+-->
+
+<!--pmd
+id: "autres-réunions"
+title: "Autres réunions"
+parent: "réunions"
+kind: "folder"
+aliases: ["new-simple-folder"]
 updated: {"date":"2026-12-17"}
 -->
 
 <!--pmd
 id: "point-gestion-droit-plateforme"
 title: "Point gestion droit plateforme"
-parent: "réunions"
+parent: "autres-réunions"
 aliases: ["new-page-17","point-gestion-droit-plateforme-autre"]
 updated: {"date":"2026-12-17"}
 -->
@@ -938,15 +957,9 @@ Fiche navette métier
 Proposition : administrateur
 
 Liste des utilisateurs avec leur role (utilisateur/admin/roles)
-<!--pmd
-id: "réunion-ia-data"
-title: "Réunion IA Data"
-parent: "réunions"
-kind: "folder"
-aliases: ["new-page-8"]
-updated: {"date":"2026-11-23"}
--->
 
+
+==highlighted text==
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
@@ -988,15 +1001,6 @@ Grosse charge de travail : renouvellement des certificats à gérer, via SSIR ?
 Il faut aussi réaliser l'architecture de nos services actuels, à transmettre au SSIR et à maintenir en interne.
 
 ==Besoin d'espace "Bac à sable"== : exemple, si on veut faire des tests pour héberger "Fichier" par exemple. Demandes déjà en cours, mais accès à étendre.
-<!--pmd
-id: "points-hebdo"
-title: "Points Hebdo"
-parent: "réunions"
-kind: "folder"
-aliases: ["new-page-5"]
-updated: {"date":"2026-11-06"}
--->
-
 <!--pmd
 id: "ph-2026-11-06"
 title: "PH 2026.11.06"
