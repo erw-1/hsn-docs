@@ -107,7 +107,7 @@ CR :
     - Témoignage des agents des collectivités "perdus" devant la nouvelle interface
 
 - Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
-    - Cela aurait pu régler nos problèmes de 
+    - Cela aurait pu régler nos problèmes de nombre de profils à faire 
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables  
 - Organisations : notre demande de développement pour  
 - Sidec effectivement dans la même configuration que nous, on va leur présenter 
