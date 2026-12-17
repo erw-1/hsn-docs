@@ -1432,6 +1432,10 @@ ajouter un glyph pour accéder à la version publiée
 
 ![image-17](assets/image-17.png)
 
+
+We could add a page width button for the live and raw md panes, like for the reader, since things cann get pretty wide in here. it it could be an editor page width setting in settings 
+
+
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
