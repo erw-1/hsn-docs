@@ -937,6 +937,8 @@ Fiche navette domaine :
 Fiche navette métier : 
 
 
+Proposition : administrateur
+
 Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 <!--pmd
 id: "réunion-ia-data"
