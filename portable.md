@@ -965,15 +965,19 @@ Suite au webinaire :
 
 INSEE (filtre les entités d'une couche).  
 Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
+Un utilisateur peu avoir plusieurs communes.
 
 On peut attribuer plusieurs communes à un utilisateur via
 
 Organisation (ne filtre rien).
-Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.
+Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
+Une organisation n'est actuellement pas liée à un filtre sur les données ou sur une emprise géographique.
+<center><img src="assets/image-5.png" alt="image-5"></center>
+
 
 Profil (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
 
-![image-5](assets/image-5.png)
+
 
 
 ---
