@@ -1873,9 +1873,9 @@ Flight performed outside direct visual line of sight.
 Appareil capable de s'élever et de circuler dans l'atmosphère terrestre.
 
 ## entités
+Aliases: feature
 
-==SIG== : une entité est un objet géolocalisé, représenté par une géométrie (point, ligne ou polygone) et décrit par des attributs.<br>
-Par exemple, une parcelle est représentée par un polygone et décrite par son numéro cadastral et sa superficie.
+==SIG== : Objet géographique d’une couche vectorielle, représenté par une géométrie (point, ligne ou polygone) et décrit par des attributs. Une parcelle est une entité représentée par un polygone.
 
 ## attribut
 
@@ -1889,7 +1889,10 @@ Par exemple, une parcelle est représentée par un polygone et décrite par son 
 Aliases: layer
 
 ==SIG== : Un ensemble de données géographiques que l’on peut afficher sur une carte.  
-Par exemple dans le cadastre, les parcelles sont une couches. Les sections en sont une autre. 
+Par exemple dans le cadastre, les parcelles sont une couches. Les sections en sont une autre.<br>
+Une couche peut être<br>
+- vectorielle quand elle présente des formes géométriques (point / ligne / polygone).
+- 
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
