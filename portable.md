@@ -30,9 +30,9 @@ L'objectif est que les données soient mutualisées pour tous les utilisateurs :
 Le fait de voir ou non la couche doit ainsi être régi par :
 > - Si l'utilisateur a souscris à l'applicatif lié à la couche 
 Les entités de cette couche doivent ensuite être filtrées en fonction de quatre niveaux d'informations :
-> - La commune
-> - L'organisation
-> - La propriété de la donnée
+> - La commune (filtre géographique)
+> - L'organisation 
+> - La propriété de la donnée (filtre attributaire)
  
 
 
