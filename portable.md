@@ -3,11 +3,11 @@ id: "home"
 title: "Home"
 kind: "home"
 tags: ["start"]
-updated: {"date":"2026-11-28"}
+updated: {"date":"2026-12-17"}
 -->
 # Accueil
 
-Ceci est un projet de test pour commencer à faire une base de connaissance tout en testant l'outil[Feedback ici](#/feedback_appli)
+Ceci est un projet de test pour commencer à faire une base de connaissance tout en testant l'outil [Feedback ici](#/feedback_appli)
 
 > [!TIP]
 > Ce document comporte plusieurs pages, exemples :  
@@ -15,10 +15,10 @@ Ceci est un projet de test pour commencer à faire une base de connaissance tout
 > [Suivi MT Voirie](#/suivi_mt_voirie)
 
 <!--pmd
-id: "d"
+id: "filtre-donnes-api-eridanis-sogefi"
 title: "Synchronisation des filtres Eridanis / Sogefi pour les couches \"API\""
 parent: "home"
-aliases: ["new-page-13"]
+aliases: ["new-page-13","d"]
 updated: {"date":"2026-12-17"}
 -->
 # Synchronisation des filtres Eridanis / Sogefi pour les couches "API"
