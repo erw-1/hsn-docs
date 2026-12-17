@@ -971,6 +971,8 @@ On peut attribuer plusieurs communes à un utilisateur via
 Organisation (ne filtre rien).
 Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.
 
+Profil (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
+
 ![image-5](assets/image-5.png)
 
 OK pour filtre géométrique à la commune  
