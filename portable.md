@@ -993,7 +993,7 @@ venn-beta
   set orga["Organisation (SIRET)"]
   set proprio["Propriété donnée"]
   set appli["Applicatif (LISTE SPANC,etc)"]
-  union insee,proprio,appli["Tout"]
+  union insee,proprio,orga,appli["Tout"]
 ```
 
 <!--pmd
