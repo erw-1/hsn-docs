@@ -917,7 +917,7 @@ Besoin d'interchangeabilité entre France et Erwan : le volet API doit être cou
 
 Problème gestion des droits sur Eridanis : 
 - obligé de mixer des périmètres de propriété et des périmètres de propriété.
-- 
+- Impossible de créer ses propres périmètres 
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
