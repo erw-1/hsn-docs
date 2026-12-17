@@ -1465,6 +1465,10 @@ Stresstests still very different from actual previewed content in live
 ![image-23](assets/image-23.png)
 
 
+![image-24](assets/image-24.png)
+
+![image-25](assets/image-25.png)
+
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
