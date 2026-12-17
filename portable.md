@@ -964,7 +964,7 @@ Suite au webinaire :
 
 
 INSEE (: OK pour filtre géométrique à la commune
-Propriété : 
+Propriété : aujourd'hui elle existe à travers le profil
 Applicatif : 
 
 ```mermaid
