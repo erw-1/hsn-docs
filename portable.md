@@ -902,12 +902,12 @@ updated: {"date":"2026-11-06"}
 
 <!--pmd
 id: "point-gestion-droit-plateforme"
-title: "point gestion droit plateforme + autre"
+title: "Point gestion droit plateforme"
 parent: "réunions"
 aliases: ["new-page-17","point-gestion-droit-plateforme-autre"]
 updated: {"date":"2026-12-17"}
 -->
-# point gestion droit plateforme + autre
+# Point gestion droit plateforme
 
 > [!CAUTION]
 > Besoin da faire avancer le sujet "scope / commune" avec sogefi
@@ -916,7 +916,8 @@ updated: {"date":"2026-12-17"}
 Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par 
 
 Problème gestion des droits sur Eridanis : 
-obliger de mixer des périmètres de propriété et des périmètres de proprité.
+- obligé de mixer des périmètres de propriété et des périmètres de propriété.
+- 
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
