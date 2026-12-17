@@ -28,7 +28,7 @@ updated: {"date":"2026-12-17"}
 Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.  
 L'objectif est que les données soient mutualisées pour tous les utilisateurs : une couche par niveau d'information d'un applicatif, dont les entités.<br><br>
 Le fait de voir ou non la couche doit ainsi être régi par :
-> - Si l'utilisateur a souscris à l'applicatif lié à la couche 
+> - Si l'utilisateur a souscris à l'applicatif lié à la couche  
 Les entités de cette couche doivent ensuite être filtrées en fonction de quatre niveaux d'informations :
 > - La commune
 > - L'organisation
