@@ -1881,11 +1881,14 @@ Aliases: feature
 
 ==SIG== : caractéristique descriptive d’une entité, comme sa superficie ou son numéro cadastral. Dans la table attributaire, un attribut est représenté par un champ.
 
-## champ
+## Champ
 
 ==SIG== : colonne de la table attributaire qui contient les valeurs d’un même attribut. Par exemple, le champ « Superficie » contient la superficie de chaque parcelle.
 
-## couche
+## Table attributaire
+==SIG== : Tableau qui regroupe les informations descriptives des entités d’une couche. Chaque ligne correspond à une entité, chaque colonne à un champ et chaque cellule contient la valeur de ce champ pour l’entité.
+
+## Couche
 Aliases: layer
 
 ==SIG== : Un ensemble de données géographiques que l’on peut afficher sur une carte.  
@@ -1898,6 +1901,7 @@ Une couche peut être :
 Critère appliqué aux valeurs d’un ou plusieurs champs pour afficher uniquement les entités qui y répondent. Par exemple, afficher uniquement les parcelles dont la superficie dépasse 1 000 m².
 
 ## Filtre géographique
+Critère qui permet d’afficher les entités d’une couche selon leur position ou leur relation avec d’autres objets géographiques. Par exemple, afficher les parcelles qui intersectent une zone inondable.
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
