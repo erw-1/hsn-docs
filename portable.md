@@ -928,7 +928,7 @@ Domaines basés sur une liste de code INSEE : évolutifs
 Nouveau domaines 
 
 Fiche navette :<br>
-- domaine géographiques basés sur une liste de codes INSEE
+- domaines géographiques basés sur une liste de codes INSEE
 - domaine de propriété des capteurs 
 - Quels applicatifs
 - Code SIREN
