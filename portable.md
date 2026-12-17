@@ -963,7 +963,9 @@ Suite au webinaire :
 
 
 
-INSEE (filtre les entités d'une couche). Usage : filtrer une couche qui couvre plusieurs communes en fonction de la commune de l'utilisateur.
+INSEE (filtre les entités d'une couche). Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
+
+
 
 OK pour filtre géométrique à la commune  
 Propriété : aujourd'hui elle existe à travers le profil  
