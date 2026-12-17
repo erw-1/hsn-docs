@@ -105,9 +105,10 @@ CR :
 - Procédure en cas de mise à jour de l'interface : Sogefi sait maintenant qu'il faut nous prévenir AVANT la mise en prod des mises à jour affectant l'interface.
     - Témoignages transmis des agents des collectivités "perdus" devant la nouvelle interface
 
-- Nos demande retours par rapport aux améliorations de Géoter/Aramis ne sont pas exaucées dans les nouvelles interfaces :
+- Nos demande retours par rapport aux améliorations de Géoter / Aramis ne sont pas exaucées dans les nouvelles interfaces :
     - Pas de "vues par défaut" avec des couches définies par utilisateur.
-    - 
+    - Pas de lien de partage avec les couches activées en paramètre
+    - Pas de légende sur sur le module collection 
 
 - Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
     - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils **nomcomcom** + **majic** + **spanc**
