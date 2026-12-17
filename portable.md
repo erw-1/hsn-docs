@@ -923,7 +923,8 @@ Proposition Antho :
 - périmètre "objet"
 - périmètre "géométrique"
 
-
+Domaines basés sur une liste de code insee : évolutifs 
+Nouveau domaines 
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
