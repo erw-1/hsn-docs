@@ -911,6 +911,7 @@ updated: {"date":"2026-12-17"}
 
 > [!CAUTION]
 > Besoin da faire avancer le sujet "scope / commune" avec sogefi
+> 
 
  
 Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par 
