@@ -901,15 +901,15 @@ updated: {"date":"2026-11-06"}
 -->
 
 <!--pmd
-id: "point-gestion-droit-plateforme-autre"
+id: "point-gestion-droit-plateforme"
 title: "point gestion droit plateforme + autre"
 parent: "réunions"
-aliases: ["new-page-17"]
+aliases: ["new-page-17","point-gestion-droit-plateforme-autre"]
 updated: {"date":"2026-12-17"}
 -->
 # point gestion droit plateforme + autre
 
-Start writing here.
+
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
