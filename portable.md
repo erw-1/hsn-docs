@@ -1886,8 +1886,10 @@ Par exemple, une parcelle est représentée par un polygone et décrite par son 
 ==SIG== : un champ est une colonne de la table attributaire qui contient les valeurs d’un même attribut pour les différentes entités. Par exemple, le champ « Superficie » contient la superficie de chaque parcelle.
 
 ## couche
+Aliases: layer
+
 ==SIG== : Un ensemble de données géographiques que l’on peut afficher sur une carte.  
-Par exemple, une couche peut regrouper les parcelles d’une commune. Les sections représentes 
+Par exemple dans le cadastre, les parcelles sont une couches. Les sections en sont une autre. 
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
