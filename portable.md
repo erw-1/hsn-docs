@@ -1435,7 +1435,13 @@ ajouter un glyph pour accéder à la version publiée
 
 We could add a page width button for the live and raw md panes, like for the reader, since things cann get pretty wide in here. it it could be an editor page width setting in settings 
 
+order : maybe : raw md / split / live / preview
+![image-18](assets/image-18.png)
 
+
+Having a br in a line will make a line render as html, idk if it's a good idea
+
+ 
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
