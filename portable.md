@@ -930,8 +930,7 @@ updated: {"date":"2026-12-17"}
 > Besoin da faire avancer le sujet "scope / commune" avec sogefi
 > Faire matcher les besoins de gestion des comptes et droits de Eridanis
 
- 
-Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par 
+Besoin d'interchangeabilité entre France et Erwan : le volet API doit être couvert par les deux profils, l'animation doit être couverte
 
 Problème gestion des droits sur Eridanis : 
 - obligé de mixer des périmètres de propriété et des périmètres de propriété : comme aramis
@@ -960,6 +959,8 @@ Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 
 
 ==Notes point Sogefi==
+
+
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
