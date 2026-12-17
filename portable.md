@@ -25,7 +25,7 @@ updated: {"date":"2026-12-17"}
 
 
 > Objectif :  
-Il faut que les utilisateurs puissent voir les données 
+Il faut que les utilisateurs puissent voir leur données 
 
 
 ## SITUATION ARAMIS ACTUELLE : Niveaux d'information et de filtres
