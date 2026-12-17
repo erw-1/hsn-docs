@@ -965,7 +965,9 @@ Suite au webinaire :
 
 INSEE (filtre les entités d'une couche). Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 
+On peut attribuer plusieurs communes à un utilisateur via
 
+Organisation (associée à un logo): 
 
 OK pour filtre géométrique à la commune  
 Propriété : aujourd'hui elle existe à travers le profil  
@@ -979,6 +981,7 @@ venn-beta
   set appli["Applicatif (LISTE SPANC,etc)"]
   union insee,proprio,appli["Tout"]
 ```
+
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
