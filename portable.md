@@ -891,6 +891,14 @@ updated: {"date":"2026-11-06"}
 -->
 
 <!--pmd
+id: "new-simple-folder"
+title: "New simple folder"
+parent: "réunions"
+kind: "folder"
+updated: {"date":"2026-12-17"}
+-->
+
+<!--pmd
 id: "point-gestion-droit-plateforme"
 title: "Point gestion droit plateforme"
 parent: "réunions"
