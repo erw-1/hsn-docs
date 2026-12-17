@@ -961,13 +961,13 @@ Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 ==Notes point Sogefi==
 Suite au webinaire : 
 
-
+## SITUATION ARAMIS ACTUELLE
 
 INSEE (filtre les entités d'une couche).  
 Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 Un utilisateur peu avoir plusieurs communes.
 
-On peut attribuer plusieurs communes à un utilisateur via
+On peut attribuer plusieurs communes à un utilisateur via 
 
 Organisation (ne filtre rien).
 Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
@@ -975,7 +975,7 @@ Une organisation n'est actuellement pas liée à un filtre sur les données ou s
 <center><img src="assets/image-5.png" alt="image-5"></center>
 
 
-Profil (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
+Profil : (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
 
 
 
@@ -996,12 +996,14 @@ venn-beta
   union insee,proprio,orga,appli["Tout"]
 ```
 
+---
+
 ```mermaid
 venn-beta
   title "Idéalement"
   set geo["Filtres géographiques"]
   set data["Filtres sur les données"]
-  union geo,data["Vue utilisateur"]
+  union geo,data["Vue"]
 ```
 
 <!--pmd
