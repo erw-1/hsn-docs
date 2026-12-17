@@ -967,7 +967,7 @@ INSEE (filtre les entités d'une couche).
 Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 Un utilisateur peu avoir plusieurs communes.
 
-On peut attribuer plusieurs communes à un utilisateur via 
+On peut attribuer plusieurs communes à un utilisateur via config utilisateur.
 
 Organisation (ne filtre rien).
 Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
