@@ -96,12 +96,12 @@ venn-beta
   union geo,data["Vue"]
 ```
 
-
+CR :
 On est volontaires pour être bêtatesteurs de Aramis v3
 Pas de mise à jour majeure au niveau fonctionnel de Aramis
 On un utilisateur peut maintenant avoir plusieurs profils
-Demande de filtre par attribut (propriétaires / domaines / applicatifs) 
-Sidec effectivement dans la même configuration que nous  
+Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables  
+Sidec effectivement dans la même configuration que nous, on va leur présenter 
 
 <!--pmd
 id: "communes-hsn"
