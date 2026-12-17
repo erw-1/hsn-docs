@@ -24,7 +24,7 @@ updated: {"date":"2026-12-17"}
 # Synchronisation des filtres Eridanis / Sogefi pour les couches "API"
 
 
-Les couches des applicatifs de geo70.fr sont basculées sur la cartographie web générale de HSN, Géoter via API.
+Les couches des applicatifs de geo70.fr sont basculées sur la cartographie web générale de HSN, Géoter via API, avec possibilité de pipeline ETL avant integration.
 
 
 > ## Objectif :  
