@@ -24,10 +24,11 @@ updated: {"date":"2026-12-17"}
 # Synchronisation des filtres Eridanis / Sogefi pour les couches "API"
 
 
-Les ap
+Les couches des applicatifs de geo70.fr sont basculées sur la cartographie web générale de HSN, Géoter.
+
 
 > ## Objectif :  
-Il faut que les utilisateurs puissent voir leur données et seulement leur données sur géoter.  
+Il faut que les utilisateurs puissent voir leur données et seulement leur données sur Géoter.  
 L'objectif est que les données soient mutualisées pour tous les utilisateurs : une couche par niveau d'information d'un applicatif, dont les entités.<br><br>
 Le fait de voir ou non la couche doit ainsi être régi par :
 > - Si l'utilisateur a souscris à l'applicatif lié à la couche  
