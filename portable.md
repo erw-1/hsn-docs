@@ -928,7 +928,8 @@ Nouveau domaines
 
 Fiche navette :<br>
 - domaine basés sur une liste de codes insee
-- Code SIRET
+- Quels applicatifs 
+- Code SIREN
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
