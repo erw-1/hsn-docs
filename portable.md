@@ -97,9 +97,9 @@ venn-beta
 ```
 
 CR :
-- Pas de mise à jour majeure au niveau fonctionnel de Aramis
+- Aramais v3 Pas de mise à jour majeure au niveau fonctionnel de Aramis
     - Pas de prise en compte de nos demandes ou de notre réalité métier 
-    - Il y a tout de même quelques des améliorations au niveau de l'ergonomie
+    - Il y a tout de même quelques des améliorations au niveau de l'ergonomie dans la configuration des couches
     - On est volontaires pour être bêtatesteurs de Aramis v3
 
 
