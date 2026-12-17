@@ -83,7 +83,7 @@ venn-beta
   set orga["Organisation (geo)"]
   set proprio["Propriété (data)"]
   set appli["Applicatif (data)"]
-  union insee,proprio,orga,appli["Tout"]
+  union insee,proprio,orga,appli
 ```
 
 ---
