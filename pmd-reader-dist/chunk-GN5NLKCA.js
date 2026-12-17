@@ -1,0 +1,1 @@
+import{a as e,n as s,q as c}from"./chunk-T4P2CDNA.js";var i=t=>!!s(c)?.contains(t);async function r(t){if(i(t)){let{present:n}=await import("./chunk-EJPPQDOT.js");t.isConnected&&n({target:t});return}try{await(e.fullscreenElement===t?e.exitFullscreen():t.requestFullscreen())}catch{}}var l=t=>!!t.closest(".pmd-presentation")||e.fullscreenElement===t;export{r as a,l as b};

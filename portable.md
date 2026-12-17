@@ -863,7 +863,7 @@ id: "voiture-3d"
 title: "Voiture 3D"
 parent: "drone"
 aliases: ["new-page-10"]
-updated: {"date":"2026-11-23"}
+updated: {"date":"2026-12-17"}
 -->
 # Voiture 3D
 
@@ -872,6 +872,8 @@ updated: {"date":"2026-11-23"}
 ---
 
 [Download Peugeot.glb](assets/petgeo.glb "download")
+
+![petgeo-2](assets/petgeo-2.glb)
 
 <!--pmd
 id: "communication"
