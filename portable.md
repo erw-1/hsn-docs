@@ -921,7 +921,9 @@ Problème gestion des droits sur Eridanis :
 
 Proposition Antho : 
 - périmètre "objet"
-- périmètre "
+- périmètre "géométrique"
+
+
 <!--pmd
 id: "réunion-ia-data"
 title: "Réunion IA Data"
