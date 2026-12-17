@@ -40,8 +40,6 @@ Les entités de cette couche doivent ensuite être filtrées en fonction de quat
 > - La propriété de la donnée 
  
 
-
-
 ## SITUATION SOGEFI ACTUELLE : Niveaux d'information et de filtres
 
 **INSEE** (filtre les entités d'une couche).
