@@ -972,7 +972,7 @@ On peut attribuer une ou plusieurs communes à un utilisateur via config utilisa
 ![image-15](assets/image-15.png)
 :::
 
-**Organisation** (ne filtre rien).
+**Organisation** (ne filtre rien).  
 Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
 Une organisation n'est actuellement pas liée à un filtre sur les données ou sur une emprise géographique.
 <center><img src="assets/image-5.png" alt="image-5"></center>
@@ -1008,7 +1008,6 @@ venn-beta
   set data["Filtres sur les données"]
   union geo,data["Vue"]
 ```
-
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
