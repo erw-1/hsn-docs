@@ -1876,6 +1876,15 @@ Appareil capable de s'élever et de circuler dans l'atmosphère terrestre.
 
 %% SIG %%
 
+## Couche
+Aliases: layer
+
+==SIG== : Un ensemble de données géographiques que l’on peut afficher sur une carte.  
+Par exemple dans le cadastre, les parcelles sont une couches. Les sections en sont une autre.<br>
+Une couche peut être : 
+- vectorielle quand elle présente des formes géométriques (point / ligne / polygone)
+- raster quand elle présente une image (scan de plan, image satellite)
+
 ## Entité
 Aliases: feature
 
@@ -1891,15 +1900,6 @@ Aliases: feature
 
 ## Table attributaire
 ==SIG== : Tableau qui regroupe les informations descriptives des entités d’une couche. Chaque ligne correspond à une entité, chaque colonne à un champ et chaque cellule contient la valeur de ce champ pour l’entité.
-
-## Couche
-Aliases: layer
-
-==SIG== : Un ensemble de données géographiques que l’on peut afficher sur une carte.  
-Par exemple dans le cadastre, les parcelles sont une couches. Les sections en sont une autre.<br>
-Une couche peut être : 
-- vectorielle quand elle présente des formes géométriques (point / ligne / polygone)
-- raster quand elle présente une image (scan de plan, image satellite)
 
 ## Filtre attributaire
 Critère appliqué aux valeurs d’un ou plusieurs champs pour afficher uniquement les entités qui y répondent. Par exemple, afficher uniquement les parcelles dont la superficie dépasse 1 000 m².
