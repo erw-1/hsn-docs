@@ -15,6 +15,72 @@ Ceci est un projet de test pour commencer à faire une base de connaissance tout
 > [Suivi MT Voirie](#/suivi_mt_voirie)
 
 <!--pmd
+id: "d"
+title: "Synchronisation des filtres Eridanis / Sogefi"
+parent: "home"
+aliases: ["new-page-13"]
+updated: {"date":"2026-12-17"}
+-->
+# Synchronisation des filtres Eridanis / Sogefi
+
+
+> Objectif :  
+Il faut que 
+
+
+## SITUATION ARAMIS ACTUELLE : Niveaux d'information et de filtres
+
+**INSEE** (filtre les entités d'une couche).
+
+++Forme++ : champ "insee" dans une couche et liste de code INSEE pour chaque utilisateur. Chaque entité d'une couche se fait filtrer géographiquement par son code INSEE géographiquement par rapport au périmètre de la commune correspondante.
+
+++Usage++ : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
+On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
+
+++Problèmes++ :  
+Exemple : LURE / CC Pays de Lure
+
+:::figure Configuration d'un utilisateur et de ses communes
+![image-15](assets/image-15.png)
+:::
+
+**Organisation** (ne filtre rien).  
+Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
+Une organisation n'est actuellement pas liée à un filtre sur les données ou sur une emprise géographique.
+<center><img src="assets/image-5.png" alt="image-5"></center>
+
+
+Profil : (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
+
+
+
+
+---
+
+OK pour filtre géométrique à la commune  
+Propriété : aujourd'hui elle existe à travers le profil  
+Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de profils
+
+```mermaid
+venn-beta
+  title "Demande de capacité de filtrage"
+  set insee["Commune (geo)"]
+  set orga["Organisation (geo)"]
+  set proprio["Propriété (data)"]
+  set appli["Applicatif (data)"]
+  union insee,proprio,orga,appli["Tout"]
+```
+
+---
+
+```mermaid
+venn-beta
+  title "Idéalement"
+  set geo["Filtres géographiques"]
+  set data["Filtres sur les données"]
+  union geo,data["Vue"]
+```
+<!--pmd
 id: "communes-hsn"
 title: "Communes HSN"
 parent: "home"
@@ -957,62 +1023,6 @@ Proposition : administrateur
 
 Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 
-
-==Notes point Sogefi==
-Suite au webinaire : 
-
-## SITUATION ARAMIS ACTUELLE : Niveaux d'information et de filtres
-
-**INSEE** (filtre les entités d'une couche).
-
-++Forme++ : champ "insee" dans une couche et liste de code INSEE pour chaque utilisateur. Chaque entité d'une couche se fait filtrer géographiquement par son code INSEE géographiquement par rapport au périmètre de la commune correspondante.
-
-++Usage++ : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
-On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
-
-++Problèmes++ :  
-Exemple : LURE / CC Pays de Lure
-
-:::figure Configuration d'un utilisateur et de ses communes
-![image-15](assets/image-15.png)
-:::
-
-**Organisation** (ne filtre rien).  
-Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
-Une organisation n'est actuellement pas liée à un filtre sur les données ou sur une emprise géographique.
-<center><img src="assets/image-5.png" alt="image-5"></center>
-
-
-Profil : (filtrer l'arbre des couches et les droits GEOTER/VOIRIE/RESEAUX HUMIDES)
-
-
-
-
----
-
-OK pour filtre géométrique à la commune  
-Propriété : aujourd'hui elle existe à travers le profil  
-Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de profils
-
-```mermaid
-venn-beta
-  title "Demande de capacité de filtrage"
-  set insee["Commune (geo)"]
-  set orga["Organisation (geo)"]
-  set proprio["Propriété (data)"]
-  set appli["Applicatif (data)"]
-  union insee,proprio,orga,appli["Tout"]
-```
-
----
-
-```mermaid
-venn-beta
-  title "Idéalement"
-  set geo["Filtres géographiques"]
-  set data["Filtres sur les données"]
-  union geo,data["Vue"]
-```
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
