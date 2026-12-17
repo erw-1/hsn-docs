@@ -963,8 +963,10 @@ Suite au webinaire :
 
 
 
-INSEE (filtre les entités): OK pour filtre géométrique à la commune
-Propriété : aujourd'hui elle existe à travers le profil
+INSEE (filtre les entités d'une couche). Usage : filtrer une couche qui couvre plusieurs communes en fonction de la commune de l'utilisateur.
+
+OK pour filtre géométrique à la commune  
+Propriété : aujourd'hui elle existe à travers le profil  
 Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de profils
 
 ```mermaid
