@@ -1441,7 +1441,10 @@ order : maybe : raw md / split / live / preview
 
 Having a br in a line will make a line render as html, idk if it's a good idea
 
- 
+ Title hash is often visible even when it's not focused
+
+![image-19](assets/image-19.png)
+
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
