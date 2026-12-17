@@ -873,7 +873,7 @@ updated: {"date":"2026-12-17"}
 
 [Download Peugeot.glb](assets/petgeo.glb "download")
 
-![petgeo-2](assets/petgeo-2.glb)
+![petgeo-2](assets/petgeo-2.glb "seamless autorotate")
 
 <!--pmd
 id: "communication"
