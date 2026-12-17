@@ -99,7 +99,8 @@ venn-beta
 CR :
 - Pas de mise à jour majeure au niveau fonctionnel de Aramis
     - On est volontaires pour être bêtatesteurs de Aramis v3
-- Procédure de 
+- Procédure en cas de mise à jour de l'interface : Sogefi sait maintenant qu'il faut nous prévenir AVANT la mise en prod des mises à jour affectant l'interface.
+    - Témoignage des agents des collectivités perdus 
 - On un utilisateur peut maintenant avoir plusieurs profils
 - Demande de filtre par attribut (propriétaires / domaines / applicatifs) cumulables  
 - Organisations : notre demande de développement pour  
