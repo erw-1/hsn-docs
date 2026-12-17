@@ -106,18 +106,20 @@ CR :
     - Témoignages transmis des agents des collectivités "perdus" devant la nouvelle interface
 
 - Nos demande retours par rapport aux améliorations de Géoter/Aramis ne sont pas exaucées dans les nouvelles interfaces :
-    - Pas de "vues par défaut"
+    - Pas de "vues par défaut" avec des couches définies par utilisateur.
+    - 
 
 - Un utilisateur peut maintenant avoir plusieurs profils : mais ils ne sont pas cumulables... 
     - Cela aurait pu régler nos problèmes de nombre de profils à faire en imaginant des droits cumulables comme lizmap : profils **nomcomcom** + **majic** + **spanc**
     - Mais comme ils ne sont toujours pas cumulables, on est obligés de faire un seul profil **nomcomcom_majic_spanc** par exemple, ce qui démultiplie le nombre de profil en fonction des possibilités de notre catalogue / nos domaines / nos permissions. La création des profils est manuelle. 
     - Un utilisateur doit changer de profil au chargement de Géoter s'il en a plusieurs, ce n'est donc pas une solution ergonomique 
 
-- Organisations : notre demande de développement pour l'ajout des "organisation" (E1138767), qui permettent d'ajouter des logos des organisations aux impressions pour nos utilisateurs, ainsi que de regrouper nos utilisateurs par organisation dans le tableau n'est pas présente dans Aramis v3 ou Géoter "v2". Nous avons notifié ce manque dans le nouvel environnement et ils ont concédé 
+- Organisations : notre demande de développement pour l'ajout des "organisation" (E1138767), qui permettent d'ajouter des logos des organisations aux impressions pour nos utilisateurs, ainsi que de regrouper nos utilisateurs par organisation dans le tableau n'est pas présente dans Aramis v3 ou Géoter "v2". Nous avons notifié ce manque dans le nouvel environnement et ils ont concédé que la montée de version ne devait pas être une régression pour nos usages.
 
-- Demande d'ajout filtre par attribut (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points. Ils sont maintenant au courant de notre besoin pour pouvoir faire correspondre les vues Ouranos / couches API Géoter. Je vais animer un atelier technique avec un exemple de données.
+- Demande d'ajout filtre par attribut, au delà de l'INSEE (propriétaires / domaines / applicatifs) cumulables pour pouvoir filtrer les couches et leur contenu en fonction de l'organisation, si elle a souscris à l'applicatif, si elle propriétaire des points. Ils sont maintenant au courant de notre besoin pour pouvoir faire correspondre les vues Ouranos / couches API Géoter. Je vais animer un atelier technique avec un exemple de données.
 
 - Ils nous ont confirmé que le SIDEC avait effectivement la même configuration que nous, je vais organiser un point avec Guillaume Malaterre pour voir si on peut brainstormer et grouper cette demande.
+
 
 
 
