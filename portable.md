@@ -1445,6 +1445,13 @@ Having a br in a line will make a line render as html, idk if it's a good idea
 
 ![image-19](assets/image-19.png)
 
+
+
+Bug : 
+![msedge_7nsr0wx1su](assets/msedge_7nsr0wx1su.mp4)
+
+
+We could connect disconnected line numbers with a line of do or something
 <!--pmd
 id: "new-page-15"
 title: "feedback 20261204 mobile"
