@@ -963,13 +963,11 @@ Suite au webinaire :
 
 ## SITUATION ARAMIS ACTUELLE
 
-INSEE (filtre les entités d'une couche).  
+**INSEE** (filtre les entités d'une couche).  
 Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
-Un utilisateur peu avoir plusieurs communes.
+On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
 
-On peut attribuer plusieurs communes à un utilisateur via config utilisateur.
-
-Organisation (ne filtre rien).
+**Organisation** (ne filtre rien).
 Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
 Une organisation n'est actuellement pas liée à un filtre sur les données ou sur une emprise géographique.
 <center><img src="assets/image-5.png" alt="image-5"></center>
