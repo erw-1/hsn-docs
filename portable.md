@@ -1446,6 +1446,8 @@ Having a br in a line will make a line render as html, idk if it's a good idea
 ![image-19](assets/image-19.png)
 
 
+br visible 
+![image-20](assets/image-20.png)
 
 Bug : 
 ![msedge_7nsr0wx1su](assets/msedge_7nsr0wx1su.mp4)
