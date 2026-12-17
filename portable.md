@@ -1875,6 +1875,10 @@ Appareil capable de s'élever et de circuler dans l'atmosphère terrestre.
 ## entités
 
 Définition SIG : une entité est un objet géolocalisé, représenté par une géométrie (point, ligne ou polygone) et décrit par des attributs. Par exemple, une parcelle est représentée par un polygone et décrite par son numéro cadastral et sa superficie.
+
+## attribut
+
+Dans un SIG, un attribut est une donnée d’une entité. Dans couche, chaque ligne correspond à une entité et chaque colonne, appelée champ, correspond à un attribut. La cellule contient la valeur de l’attribut pour cette entité. Par exemple, pour une parcelle, le champ « Superficie » d'une entité peut contenir la valeur « 850 m² ».
 <!--pmd
 id: "drone_intro"
 title: "Intro drones"
