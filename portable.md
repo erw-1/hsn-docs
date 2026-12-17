@@ -959,7 +959,9 @@ Proposition : administrateur
 Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 
 
-==highlighted text==
+==Notes point Sogefi==
+
+
 <!--pmd
 id: "réunion-ia-2026-11-23"
 title: "Réunion IA 2026.11.23"
