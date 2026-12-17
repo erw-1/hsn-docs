@@ -961,11 +961,15 @@ Liste des utilisateurs avec leur role (utilisateur/admin/roles)
 ==Notes point Sogefi==
 Suite au webinaire : 
 
-## SITUATION ARAMIS ACTUELLE
+## SITUATION ARAMIS ACTUELLE : Niveaux d'information et de filtres
 
 **INSEE** (filtre les entités d'une couche).  
 Usage : filtrer une couche qui couvre plusieurs communes en fonction du périmètre de la commune de l'utilisateur.
 On peut attribuer une ou plusieurs communes à un utilisateur via config utilisateur.
+
+:::figure Configuration d'un utilisateur
+![image-15](assets/image-15.png)
+:::
 
 **Organisation** (ne filtre rien).
 Usage : sert à ajouter des logos pour les impressions de carte d'un groupe d'utilisateur et à ajouter une colonne dans le tableau des utilisateurs de Géoter. Un utilisateur ne peut avoir qu'une organisation.  
@@ -986,7 +990,7 @@ Applicatif : aujourd'hui il n'y a rien, à part si on fait des variations de pro
 
 ```mermaid
 venn-beta
-  title "Filtres de la données : qui voit quoi"
+  title "Demande de capacité de filtrage"
   set insee["Commune (geo)"]
   set orga["Organisation (geo)"]
   set proprio["Propriété (data)"]
