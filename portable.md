@@ -1367,6 +1367,7 @@ Point hebdo
     * 1 eridanis alsatis 
     * 1 eridanis 
     
+  prévoir le point spanc 
   
 <!--pmd
 id: "notes-conflans"
