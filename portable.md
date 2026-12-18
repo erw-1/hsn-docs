@@ -1345,6 +1345,57 @@ Point hebdo
 Créer un espace ressource de tutos spécifiques sur des features des applicatifs<br>
 Suite territoriale. Base adresse, SIPR, Geoter, idéalement pour éviter le SAV, il faudrait ship des choses avec quelques tutos sur les fonctions de base.  
 <!--pmd
+id: "ph-2026-12-11_copy"
+title: "PH 2026.12.11 copy"
+parent: "points-hebdo"
+aliases: ["new-page-16"]
+updated: {"date":"2026-12-11"}
+-->
+# PH 2026.12.11
+
+Point hebdo 
+
+
+
+==Budget / GEOTER==  
+[x] D’après le tableau, calculer le montant prévisionnel pour GEOTER au prorata de l’année.  
+[x] Estimation si tout le monde démarre en janvier : 14 398 €.  
+
+==Recettes / PV==   
+[?] Clarifier la situation des PV de recette avant le point du 17/12.  
+[?] Voir s’il est possible de les envoyer le 15/12.  
+
+==Gateway==  
+[?] Confirmer si toutes les données sont à jour.  
+[?] Vérifier s’il est possible d’afficher le chiffre correspondant à ce qui reste dans la légende.  
+
+==Données fibre / Grace THD==    
+[?] déposer les données fibre au plus tôt, (en vue de la création de l'outil RODP)  
+[?] Préciser, pour chaque câble, s’il est aérien ou souterrain, ainsi que le propriétaire de l’infrastructure.  
+
+==Veille / standard national voirie==  
+[?] Suivre le standard national sur la voirie mis en place par l’ANCT.  
+
+==Standard STAR’Eaux / Sogefi==  
+[?] d'où vient l'information comme quoi SOGEFI ne veut pas partir sur le sujet star'eaux?? 
+
+==Passerelle ADS / ING70 // SOGEFI==  
+[x] Clarifier le devis pour intégrer ING70 à la passerelle ADS.    
+[x] Faire le point sur Cart’ADS avec Olivier (où est-ce qu'on en est?). 
+ 
+==SPANC (angoisse)==  
+[x] Prévoir une intervention entre le 18 et le 23 janvier, en privilégiant les 19, 20 ou 21 janvier.  
+[?] Les accès restent coupés tant que l 
+
+==Saint-Rémy / contrats et données==  
+[?] Clarifier la question concernant Saint-Rémy, les contrats et les données.  
+
+==SIPR / accompagnement==  
+[?] Préparer le dossier d’accompagnement pour le SIPR.
+
+Créer un espace ressource de tutos spécifiques sur des features des applicatifs<br>
+Suite territoriale. Base adresse, SIPR, Geoter, idéalement pour éviter le SAV, il faudrait ship des choses avec quelques tutos sur les fonctions de base.  
+<!--pmd
 id: "notes-conflans"
 title: "Notes Conflans"
 parent: "déplacements"
