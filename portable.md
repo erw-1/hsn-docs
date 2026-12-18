@@ -1361,6 +1361,10 @@ Point hebdo
 
 * Prévoir un point de formation pour Delphine et Anthony pour ARAMIS formation 
 * prévoir un point avec SIDEC (Guillaume M.) pour lui expliquer le contexte ARAMIS/Gestion de droits et pour voir si lui est interessé pour une harmonisation de gestion, voire pour un rdv commun et pour mutualiser les coûts 
+
+
+
+==Divers== 
 * futur kick off en mars : sur 2j en 4 sequence : 
     * 1 sogefi 
     * 1 eridanis sogefi 
@@ -1369,6 +1373,7 @@ Point hebdo
     
   prévoir le point spanc 
   prevoir de nouvelles formations
+  cb de formation à prévoir pour geoter? 
   
 <!--pmd
 id: "notes-conflans"
