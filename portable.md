@@ -1368,6 +1368,7 @@ Point hebdo
     * 1 eridanis 
     
   prévoir le point spanc 
+  prevoir de nouvelles formations
   
 <!--pmd
 id: "notes-conflans"
